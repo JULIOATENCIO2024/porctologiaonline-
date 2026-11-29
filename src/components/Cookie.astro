@@ -21,7 +21,7 @@ const c = ui.cookie;
       var t=e.target.closest('[data-consent]');if(!t)return;var ok=t.getAttribute('data-consent')==='yes';
       try{localStorage.setItem('po-consent',ok?'yes':'no');}catch(e){}
       b.hidden=true;
-      if(ok){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.poLoadAds)window.poLoadAds();}
+      if(ok){if(window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});if(window.poLoadAds)window.poLoadAds();if(window.posthog&&posthog.opt_in_capturing)posthog.opt_in_capturing();}
     });
   })();
   </script>

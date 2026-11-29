@@ -598,6 +598,7 @@ export const pages: Page[] = [
         h2: '4. Datos de salud y publicidad',
         paras: [
           'Nunca enviamos a plataformas de publicidad o analítica el nombre de tu enfermedad, tus síntomas ni el contenido de tus mensajes. Las herramientas de medición solo registran visitas y clics en los botones de contacto o pago.',
+          'Usamos PostHog, una herramienta de analítica, para mejorar la web: registra de forma anónima las páginas visitadas, los clics en los botones de contacto y grabaciones de la navegación en las que los datos personales quedan ocultos. No te identifica por tu nombre, teléfono ni correo.',
           'La videollamada no se graba.',
         ],
       },

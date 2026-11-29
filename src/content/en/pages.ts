@@ -547,6 +547,7 @@ export const pages: Page[] = [
           `Payment confirmation from the payment provider (we do not store your card details).`,
           `Health information you share during the visit or send as records, and the written report the physician prepares.`,
           `Basic website usage data through analytics and advertising tags (pages viewed and clicks on booking buttons). We never send health conditions or form data to advertising platforms.`,
+          `Anonymous analytics with PostHog to improve the website: pages viewed, clicks on contact buttons and session recordings in which personal data is hidden. It does not identify you by name, phone number or email.`,
         ],
       },
       {

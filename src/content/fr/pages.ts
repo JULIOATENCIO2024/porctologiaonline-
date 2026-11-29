@@ -549,6 +549,7 @@ export const pages: Page[] = [
           'Les informations de santé que vous partagez pendant la consultation et les documents que vous envoyez',
           'Les informations de paiement nécessaires à la transaction, traitées par le prestataire de paiement',
           'Des données de navigation sur le site, selon vos choix en matière de cookies',
+          'Des mesures d’audience anonymes avec PostHog, uniquement si vous acceptez les cookies : pages vues, clics sur les boutons de contact et enregistrements de navigation où les données personnelles sont masquées',
         ],
       },
       {
