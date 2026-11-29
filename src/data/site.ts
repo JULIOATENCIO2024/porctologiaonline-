@@ -13,12 +13,12 @@ export const site = {
   // TODO(BUILD §0.2): link de pago de USD 50 (Mercado Pago, PayPal, Stripe o SaludPay).
   PAY_LINK_USD50: '',
   // TODO(BUILD §0.3–0.5): píxeles y Google nuevos de esta web.
-  META_PIXEL_ID: '',
-  TIKTOK_PIXEL_ID: '',
-  GA4_ID: '',
-  AW_ID: '',
+  META_PIXEL_ID: '1486064163617586', // mismo píxel de la Clínica Proctológica (decisión de Julio, 29-nov-2026)
+  TIKTOK_PIXEL_ID: 'DBUV143C77UB463C7T80', // mismo píxel de la Clínica Proctológica
+  GA4_ID: 'G-BD420K7QQ8', // propiedad «Proctología Online» en la cuenta Grupo 24 (29-nov-2026)
+  AW_ID: 'AW-18571669503', // Google Ads Clínica Proctológica Lima (443-441-2742)
   // TODO: etiqueta de la conversión «Clic WhatsApp/Pago – Proctología Online» en Google Ads.
-  CONTACT_LABEL: '',
+  CONTACT_LABEL: 'JSjiCP763MEdEP_f1JdF', // conversión «WhatsApp - Proctología Online»
   // TODO(BUILD §6): Microsoft Clarity.
   CLARITY_ID: '',
   // Clínica (datos ya confirmados en las webs hermanas de la red).
