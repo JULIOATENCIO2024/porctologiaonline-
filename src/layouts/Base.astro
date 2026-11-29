@@ -17,8 +17,9 @@ interface Props {
   schema?: unknown;
   noindex?: boolean;
   landing?: boolean; // sin menú (landings de pauta)
+  image?: string; // imagen propia de la página (ruta /…), para og:image
 }
-const { route, title, description, schema, noindex = false, landing = false } = Astro.props;
+const { route, title, description, schema, noindex = false, landing = false, image } = Astro.props;
 const lang: Lang = route.lang;
 const { ui, conditions } = content[lang];
 const canonical = new URL(route.path, site.url).href;
@@ -69,7 +70,7 @@ const year = 2026;
 <meta property="og:site_name" content={site.name}>
 <meta property="og:locale" content={OG_LOCALE[lang]}>
 <meta property="og:url" content={canonical}>
-<meta property="og:image" content={`${site.url}/og.jpg`}>
+<meta property="og:image" content={`${site.url}${image ?? '/og.jpg'}`}>
 {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 <Tracking lang={lang} />
 </head>

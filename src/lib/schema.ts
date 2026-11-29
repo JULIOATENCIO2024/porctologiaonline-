@@ -43,7 +43,7 @@ export function buildSchema(o: {
   withOffer?: boolean;
   reviewedBy?: Doctor; // revisor del artículo (por defecto, el revisor del sitio)
   lastReviewed?: string;
-  article?: { headline: string; datePublished: string; dateModified: string; wordCount: number; citations: Ref[]; keywords: string };
+  article?: { headline: string; datePublished: string; dateModified: string; wordCount: number; citations: Ref[]; keywords: string; image?: string };
 }) {
   const c = site.clinic;
   const graph: Record<string, unknown>[] = [
@@ -97,7 +97,7 @@ export function buildSchema(o: {
       author: { '@id': ORG_ID },
       publisher: { '@id': ORG_ID },
       reviewedBy: { '@id': docId(o.reviewedBy ?? reviewer) },
-      image: `${site.url}/og.jpg`,
+      image: `${site.url}${o.article.image ?? '/og.jpg'}`,
       citation: o.article.citations.map((c) => ({ '@type': 'CreativeWork', name: c.label, url: c.url })),
     });
   if (o.faqs?.length)

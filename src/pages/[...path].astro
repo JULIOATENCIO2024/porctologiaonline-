@@ -49,6 +49,7 @@ const GL = {
   en: { index: 'Colorectal health guides', indexLead: 'Medical guides reviewed by proctologists at Clínica Proctológica de Lima, with references to clinical guidelines and studies. Each one covers what it is, how to recognize it, your options and when to see a specialist.', short: 'Short answer', key: 'Key takeaways', read: 'min read', updated: 'Updated', related: 'Keep reading', moreOn: 'Consultation page', other: 'Other topics', disclaimer: 'This guide is for information only and does not replace a medical visit. If you have heavy bleeding, fever or severe pain, go to the emergency room.' },
   fr: { index: 'Guides de proctologie', indexLead: 'Des guides médicaux relus par des proctologues de la Clínica Proctológica de Lima, avec des références aux recommandations et aux études. Chacun explique de quoi il s’agit, comment le reconnaître, les options et quand consulter.', short: 'En bref', key: 'À retenir', read: 'min de lecture', updated: 'Mis à jour', related: 'À lire aussi', moreOn: 'Page de la consultation', other: 'Autres sujets', disclaimer: 'Ce guide est informatif et ne remplace pas une consultation. En cas de saignement abondant, de fièvre ou de douleur intense, rendez-vous aux urgences.' },
 }[lang];
+const guideImg = (key: string) => `/guias/${key}.webp`;
 const gDoc = guide ? doctorById(guide.reviewer) : null;
 const gCond = guide && guide.condition ? C.conditions.find((c) => c.key === guide.condition) : null;
 const gRelated: Guide[] = guide ? [...guidesOf(lang).filter((g) => g.key !== guide.key && g.condition && g.condition === guide.condition), ...guidesOf(lang).filter((g) => g.key !== guide.key && g.condition !== guide.condition)].slice(0, 4) : [];
@@ -74,7 +75,7 @@ if (guide && gDoc) {
   title = guide.title; description = guide.description;
   const idx = { name: GL.index, url: new URL(guidesHref(lang), site.url).href };
   schema = buildSchema({ lang, url, title, description, type: 'MedicalWebPage', about: gCond?.navLabel, faqs: guide.faqs, crumbs: [home, idx, { name: guide.h1, url }], physicians: [gDoc], reviewedBy: gDoc, lastReviewed: guide.updated ?? guide.date,
-    article: { headline: guide.h1, datePublished: guide.date, dateModified: guide.updated ?? guide.date, wordCount: guide.words, citations: guide.refs, keywords: guide.keyword } });
+    article: { headline: guide.h1, datePublished: guide.date, dateModified: guide.updated ?? guide.date, wordCount: guide.words, citations: guide.refs, keywords: guide.keyword, image: guideImg(guide.key) } });
 } else if (isGuides) {
   title = `${GL.index} | ${site.name}`; description = GL.indexLead.slice(0, 158);
   schema = buildSchema({ lang, url, title, description, crumbs: [home, { name: GL.index, url }] });
@@ -92,7 +93,7 @@ const contactLabels = {
 }[lang];
 const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
 ---
-<Base route={route} title={title} description={description} schema={schema} noindex={noindex} landing={!!lp}>
+<Base route={route} title={title} description={description} schema={schema} noindex={noindex} landing={!!lp} image={guide ? guideImg(guide.key) : undefined}>
 
 {cond && (
   <article class="wrap">
@@ -242,6 +243,7 @@ const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
             <p>{ui.reviewedBy} <strong class="text-ink">{docName(gDoc, lang)}</strong>{filled(gDoc.cmp) && ` (CMP ${gDoc.cmp}${filled(gDoc.rne) ? ` · RNE ${gDoc.rne}` : ''})`}<br />{GL.updated}: <time datetime={guide.updated ?? guide.date}>{fmtDate(guide.updated ?? guide.date)}</time> · {guide.minutes} {GL.read}</p>
           </div>
         </header>
+        <img src={guideImg(guide.key)} alt={guide.h1} width="1200" height="800" fetchpriority="high" decoding="async" class="mb-8 aspect-[3/2] w-full rounded-2xl bg-brand-soft object-cover" />
         <section class="mb-8 rounded-2xl border-2 border-brand bg-brand-soft p-5 sm:p-6" aria-label={GL.short}>
           <h2 class="mb-2 font-sans text-lg font-bold">{GL.short}</h2>
           <p class="mb-4">{guide.summary}</p>
@@ -287,10 +289,11 @@ const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
         <h2 class="mb-4 text-2xl">{grp.label}</h2>
         <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {grp.items.map((g) => (
-            <li><a href={guideHref(lang, g.key)} class="card block h-full text-ink no-underline transition hover:border-brand hover:shadow-md">
-              <span class="mb-1 block font-serif text-lg font-semibold">{g.h1}</span>
+            <li><a href={guideHref(lang, g.key)} class="card block h-full overflow-hidden !p-0 text-ink no-underline transition hover:border-brand hover:shadow-md">
+              <img src={guideImg(g.key)} alt="" width="600" height="400" loading="lazy" decoding="async" class="aspect-[3/2] w-full bg-brand-soft object-cover" />
+              <span class="block px-5 pt-4"><span class="mb-1 block font-serif text-lg font-semibold">{g.h1}</span>
               <span class="block text-[15px] text-muted">{g.description}</span>
-              <span class="mt-2 block text-sm font-semibold text-brand">{g.minutes} {GL.read} →</span>
+              <span class="mt-2 block pb-5 text-sm font-semibold text-brand">{g.minutes} {GL.read} →</span></span>
             </a></li>
           ))}
         </ul>
