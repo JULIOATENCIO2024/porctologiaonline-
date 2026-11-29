@@ -1,0 +1,26 @@
+{
+  "key": "ligadura-hemorroides",
+  "query": "rubber band ligation hemorrhoids efficacy complications recurrence systematic review",
+  "sources": [
+    { "label": "Ashburn JH. Hemorrhoidal Disease: A Review. JAMA, 2025.", "url": "https://consensus.app/papers/details/w:15bf4251-d7dd-40c2-a75b-51d2e5ba20b3/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Brown SR, et al. Haemorrhoidal artery ligation versus rubber band ligation for the management of symptomatic second-degree and third-degree haemorrhoids (HubBLe): a multicentre, open-label, randomised controlled trial. The Lancet, 2016.", "url": "https://consensus.app/papers/details/w:5f096aab-244e-48f3-86a4-c7e910a9c7dc/?utm_source=claude_desktop", "type": "RCT" },
+    { "label": "Shanmugam V, et al. Rubber band ligation versus excisional haemorrhoidectomy for haemorrhoids. Cochrane Database of Systematic Reviews, 2005.", "url": "https://consensus.app/papers/details/w:5e25061b-df26-4b8c-ae04-fb949a84d618/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Musallam R, et al. Rubber Band Ligation versus Infrared Coagulation in the Management of Hemorrhoidal Disease: A Systematic Review and Meta-Analysis. The American Journal of Gastroenterology, 2022.", "url": "https://consensus.app/papers/details/w:eac2fc80-a44b-4ecc-aab2-de74f005e91e/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Johanson JF, et al. Optimal nonsurgical treatment of hemorrhoids: a comparative analysis of infrared coagulation, rubber band ligation, and injection sclerotherapy. The American Journal of Gastroenterology, 1992.", "url": "https://consensus.app/papers/details/w:72cccf8f-a1b5-4bdb-bc27-0908a31bbf7b/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Jutabha R, et al. Randomized Prospective Study of Endoscopic Rubber Band Ligation Compared With Bipolar Coagulation for Chronically Bleeding Internal Hemorrhoids. The American Journal of Gastroenterology, 2009.", "url": "https://consensus.app/papers/details/w:87d356a1-9924-42b1-87bf-fb3e912fd545/?utm_source=claude_desktop", "type": "RCT" }
+  ],
+  "facts": [
+    { "fact": "Rubber band ligation places a small band around the base of the internal hemorrhoid during anoscopy to cut off its blood supply; it is the first-line office procedure for grade I to III internal hemorrhoids that persist despite diet changes.", "source": 0 },
+    { "fact": "Banding resolves symptoms in 89% of patients, although repeat banding is needed in up to 20%.", "source": 0 },
+    { "fact": "Banding is simple, needs no anaesthetic and allows rapid recovery.", "source": 1 },
+    { "fact": "In the HubBLe trial (grade II-III hemorrhoids), recurrence at 1 year was 49% after a single banding session versus 30% after artery ligation surgery, mainly because banding patients needed repeat bandings.", "source": 1 },
+    { "fact": "Banding hurt less than artery ligation: mean pain score 3.4 versus 4.6 on day 1 and 1.6 versus 3.1 on day 7; serious adverse events occurred in 1% after banding versus 7% after artery ligation.", "source": 1 },
+    { "fact": "A meta-analysis of 6 randomized trials (740 patients) found banding and infrared coagulation control symptoms similarly, but banding had much less recurrence (odds ratio 0.27) at the cost of more pain after the procedure.", "source": 3 },
+    { "fact": "In a pooled analysis of 5 trials (863 patients), significantly fewer patients needed further treatment after banding than after infrared coagulation or sclerotherapy, although banding caused more post-treatment pain.", "source": 4 },
+    { "fact": "For chronically bleeding grade II-III hemorrhoids, banding succeeded in 92% versus 62% with bipolar coagulation and needed fewer sessions (2.3 versus 3.8); recurrence at 1 year was 10%.", "source": 5 },
+    { "fact": "Compared with banding, excisional hemorrhoidectomy gives better long-term control for grade III hemorrhoids, but with more pain, more complications and more time off work.", "source": 2 },
+    { "fact": "For grade II hemorrhoids, banding and excisional surgery gave similar results, so banding can be the treatment of choice for grade II, reserving surgery for grade III or recurrence after banding.", "source": 2 },
+    { "fact": "Fewer patients needed re-treatment after hemorrhoidectomy than after banding (relative risk 0.20), but patient satisfaction was similar with both.", "source": 2 },
+    { "fact": "Banding is not used for external hemorrhoids; external disease rarely requires surgery unless it is acutely thrombosed.", "source": 0 }
+  ]
+}

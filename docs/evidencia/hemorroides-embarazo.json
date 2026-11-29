@@ -1,0 +1,25 @@
+{
+  "key": "hemorroides-embarazo",
+  "query": "hemorrhoids during pregnancy and postpartum prevalence risk factors management",
+  "sources": [
+    { "label": "Sabonytė-Balšaitienė Ž, et al. Incidence and Risk Factors of Perianal Pathology during Pregnancy and Postpartum Period: A Prospective Cohort Study. Journal of Clinical Medicine, 2024.", "url": "https://consensus.app/papers/details/w:53dd9d50-90f2-4c41-849c-849e04798091/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Peery AF, et al. Risk Factors for Hemorrhoids on Screening Colonoscopy. PLoS ONE, 2015.", "url": "https://consensus.app/papers/details/w:caa15e8b-41c0-424c-8087-b34bd22a9429/?utm_source=claude_desktop", "type": "cross-sectional" },
+    { "label": "Quijano CE, et al. Conservative management of symptomatic and/or complicated haemorrhoids in pregnancy and the puerperium. Cochrane Database of Systematic Reviews, 2005.", "url": "https://consensus.app/papers/details/w:718cbae3-47a0-4ebf-b9a9-d90dfc0af342/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Kibret AA, et al. Prevalence and associated factors of hemorrhoids among adult patients visiting the surgical outpatient department in the University of Gondar Comprehensive Specialized Hospital, Northwest Ethiopia. PLoS ONE, 2021.", "url": "https://consensus.app/papers/details/w:810f4dd6-e161-45ef-9acc-af0664fe8247/?utm_source=claude_desktop", "type": "cross-sectional" }
+  ],
+  "facts": [
+    { "fact": "Pregnancy and the period after birth predispose to symptomatic hemorrhoids, which are the most common anorectal disease at these stages; symptoms are usually mild and transient, mainly intermittent bleeding and pain.", "source": 2 },
+    { "fact": "Reported incidence of hemorrhoids in pregnancy ranges from 15% to 41%; they are most frequent in the last trimester and the first month after delivery.", "source": 0 },
+    { "fact": "In a prospective cohort of 190 women, 34.6% developed hemorrhoidal disease after delivery and 56.9% developed some perianal problem.", "source": 0 },
+    { "fact": "A newborn birth weight of 3380 g or more was associated with about 4 times higher odds of postpartum hemorrhoidal disease.", "source": 0 },
+    { "fact": "A second stage of labour lasting 38 minutes or more was associated with a higher risk of perianal problems (odds ratio 2.81).", "source": 0 },
+    { "fact": "Eating fruits and vegetables every day was protective against perianal problems in pregnancy and after birth (odds ratio 0.35).", "source": 0 },
+    { "fact": "An estimated 85% of pregnant women in the second and third trimester have hemorrhoids, according to the literature cited in a large colonoscopy study.", "source": 1 },
+    { "fact": "Having been pregnant was not associated with having hemorrhoids later in life (odds ratio 0.93), suggesting that pregnancy hemorrhoids usually resolve after delivery.", "source": 1 },
+    { "fact": "Constipation was associated with more hemorrhoids (odds ratio 1.43), while a high intake of grain fiber was associated with fewer (odds ratio 0.78).", "source": 1 },
+    { "fact": "For many women, symptoms resolve spontaneously soon after birth, so any corrective procedure is usually postponed until some time after delivery.", "source": 2 },
+    { "fact": "An oral venotonic medication looked promising for relieving grade 1 and 2 hemorrhoid symptoms in pregnancy, but the Cochrane review could not recommend it until its safety in pregnancy is confirmed.", "source": 2 },
+    { "fact": "The most commonly used approaches in pregnancy, such as diet changes and local treatments, have not been properly evaluated in trials.", "source": 2 },
+    { "fact": "In adults in general, constipation was strongly associated with hemorrhoids (adjusted odds ratio 4.32).", "source": 3 }
+  ]
+}

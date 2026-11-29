@@ -1,0 +1,26 @@
+{
+  "key": "condilomas-vph",
+  "query": "anal condylomata acuminata HPV epidemiology anal intraepithelial neoplasia HIV men who have sex with men risk",
+  "sources": [
+    { "label": "Lin C, et al. Human papillomavirus types from infection to cancer in the anus, according to sex and HIV status: a systematic review and meta-analysis. The Lancet Infectious Diseases, 2017.", "url": "https://consensus.app/papers/details/w:c3009e83-8041-4938-83c8-d7b6d8572288/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Wei F, et al. Epidemiology of anal human papillomavirus infection and high-grade squamous intraepithelial lesions in 29 900 men according to HIV status, sexuality, and age: a collaborative pooled analysis of 64 studies. The Lancet HIV, 2021.", "url": "https://consensus.app/papers/details/w:622d0f2b-dbde-468c-84d7-78d48c8b186e/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Machalek DA, et al. Anal human papillomavirus infection and associated neoplastic lesions in men who have sex with men: a systematic review and meta-analysis. The Lancet Oncology, 2012.", "url": "https://consensus.app/papers/details/w:fca447dc-4028-4842-a136-d191998130cf/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Palefsky JM, et al. Anal Human Papillomavirus Infection Progression to Disease Among Men Who Have Sex With Men. Clinical Infectious Diseases, 2025.", "url": "https://consensus.app/papers/details/w:18e32b5c-2b9d-4dd3-93cd-349adfab3a36/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Macaya A, et al. Interventions for anal canal intraepithelial neoplasia. Cochrane Database of Systematic Reviews, 2012 (updated 2025).", "url": "https://consensus.app/papers/details/w:79888d94-9ac3-4b6b-ab01-a08d55a92b1d/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Palefsky JM, et al. High Prevalence of Anal High-Grade Squamous Intraepithelial Lesions, and Prevention Through Human Papillomavirus Vaccination, in Young Men Who Have Sex With Men Living With Human Immunodeficiency Virus. Clinical Infectious Diseases, 2021.", "url": "https://consensus.app/papers/details/w:aa1ee987-d4ed-4db4-abc1-1f23be76b822/?utm_source=claude_desktop", "type": "cohort" }
+  ],
+  "facts": [
+    { "fact": "In young HIV-negative men who have sex with men, the low-risk HPV types 6 (55.7%) and 11 (25.3%) were the predominant types found in anal warts (condyloma) and low-grade lesions.", "source": 3 },
+    { "fact": "Among unvaccinated young men with a new persistent anal HPV infection, 43.1% developed anal warts or low-grade lesions within 30 months.", "source": 3 },
+    { "fact": "Anal HPV infection is very common: in people with normal anal cytology, prevalence ranged from 42% in HIV-negative women to 76% in HIV-positive men.", "source": 0 },
+    { "fact": "Nearly 90% of anal cancers are estimated to be caused by HPV; risk is increased by anal intercourse, HIV-related immune suppression and, more weakly, smoking.", "source": 0 },
+    { "fact": "HPV16 is by far the most cancer-causing HPV type in the anus, and its share increases from high-grade lesions to anal cancer.", "source": 0 },
+    { "fact": "In a pooled analysis of 29 900 men, high-risk anal HPV was found in 6.9% of HIV-negative heterosexual men, 41.2% of HIV-negative men who have sex with men and 74.3% of HIV-positive men who have sex with men.", "source": 1 },
+    { "fact": "HIV was a significant predictor of high-grade precancerous anal lesions (adjusted prevalence ratio 1.54), and HIV-positive men who have sex with men are a priority for anal cancer screening.", "source": 1 },
+    { "fact": "High HPV prevalence in young men supports gender-neutral HPV vaccination before the start of sexual activity.", "source": 1 },
+    { "fact": "In HIV-positive men who have sex with men, the pooled anal cancer incidence was 45.9 per 100 000 men versus 5.1 per 100 000 in HIV-negative men who have sex with men.", "source": 2 },
+    { "fact": "Rates of progression from anal precancer to cancer appear substantially lower than for cervical precancer.", "source": 2 },
+    { "fact": "In young men living with HIV, 34% already had high-grade anal lesions at screening; vaccinated men not previously exposed to a vaccine HPV type developed no new lesions of that type.", "source": 5 },
+    { "fact": "In a large trial in people living with HIV, treating precancerous anal lesions guided by high-resolution anoscopy lowered anal cancer from 0.9% to 0.4% compared with monitoring alone, although the certainty of evidence is very low.", "source": 4 }
+  ]
+}

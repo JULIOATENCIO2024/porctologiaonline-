@@ -1,0 +1,27 @@
+{
+  "key": "estrenimiento-cronico",
+  "query": "chronic idiopathic constipation management guideline fiber laxatives dyssynergic defecation biofeedback",
+  "sources": [
+    { "label": "Chang L, et al. American Gastroenterological Association-American College of Gastroenterology Clinical Practice Guideline: Pharmacological Management of Chronic Idiopathic Constipation. Gastroenterology, 2023.", "url": "https://consensus.app/papers/details/w:ed63f40d-e8cf-41c4-8af8-b19c40b2c0e3/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Serra J, et al. European society of neurogastroenterology and motility guidelines on functional constipation in adults. Neurogastroenterology & Motility, 2019.", "url": "https://consensus.app/papers/details/w:a4b8be94-3612-45ad-8f6f-2d373dc8d206/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Bharucha AE, et al. Mechanisms, Evaluation, and Management of Chronic Constipation. Gastroenterology, 2020.", "url": "https://consensus.app/papers/details/w:e0352736-6319-4fc9-a063-39d38449798b/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Sharma A, et al. Review article: diagnosis, management and patient perspectives of the spectrum of constipation disorders. Alimentary Pharmacology & Therapeutics, 2021.", "url": "https://consensus.app/papers/details/w:983b63c1-a33a-4d9f-9225-6fdd73966feb/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Bharucha AE, et al. Chronic Constipation. Mayo Clinic Proceedings, 2019.", "url": "https://consensus.app/papers/details/w:c292f7ba-64ec-4ddd-b347-73ae8f78f6de/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Camilleri M, et al. Chronic constipation. Nature Reviews Disease Primers, 2017.", "url": "https://consensus.app/papers/details/w:fb801a5e-f709-4f34-b691-f9262ab9d87a/?utm_source=claude_desktop", "type": "review" }
+  ],
+  "facts": [
+    { "fact": "Chronic constipation has a worldwide prevalence of about 15% and is one of the most frequent digestive diagnoses in outpatient clinics.", "source": 2 },
+    { "fact": "Straining, a feeling of incomplete emptying and a sense of anal blockage are as important as having few bowel movements.", "source": 2 },
+    { "fact": "Constipation can be primary (normal transit, slow transit or a defecation disorder of the pelvic floor) or secondary to medications or, rarely, structural problems.", "source": 2 },
+    { "fact": "Most constipation is self-managed, but 22% of people seek care, mostly from primary care doctors.", "source": 4 },
+    { "fact": "Red flags such as unintentional weight loss or rectal bleeding must be excluded first because they can indicate polyps or tumours.", "source": 5 },
+    { "fact": "Apart from a blood count, no tests are needed without alarm symptoms; a careful digital rectal examination is essential and age-appropriate colon screening should be done.", "source": 2 },
+    { "fact": "Treatment should start with fiber supplements and osmotic and/or stimulant laxatives, which are safe for long-term use.", "source": 2 },
+    { "fact": "The AGA-ACG guideline conditionally recommends fiber supplements as first-line therapy, particularly for people with low dietary fiber; adequate hydration should accompany fiber, and gas is a common side effect.", "source": 0 },
+    { "fact": "The AGA-ACG panel issued 10 recommendations and made strong recommendations for several osmotic, stimulant and newer prescription treatments for adults with chronic idiopathic constipation.", "source": 0 },
+    { "fact": "The European guideline agreed 73 statements; high-level evidence supports anorectal manometry to assess anorectal function and osmotic laxatives for treatment.", "source": 1 },
+    { "fact": "Patients who do not respond to over-the-counter treatments should have anorectal tests to look for a defecation disorder.", "source": 2 },
+    { "fact": "Biofeedback therapy (4 to 6 sessions) is effective in 70-80% of patients with dyssynergic defecation, and the benefit has been sustained for 12 to 44 months.", "source": 3 },
+    { "fact": "Defecation disorders respond less to laxatives and more to pelvic floor biofeedback; surgery is reserved for selected patients with severe slow-transit constipation.", "source": 4 }
+  ]
+}

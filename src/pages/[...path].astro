@@ -8,7 +8,8 @@ import Faq from '../components/Faq.astro';
 import Sections from '../components/Sections.astro';
 import Cta from '../components/Cta.astro';
 import Team from '../components/Team.astro';
-import { routes, content, conditionHref, pageHref, prefix, lpTag, LP_CONDITION, type Route } from '../lib/routes';
+import { routes, content, conditionHref, pageHref, prefix, lpTag, LP_CONDITION, guideHref, guidesHref, type Route } from '../lib/routes';
+import { guideOf, guidesOf, type Guide } from '../lib/guides';
 import { buildSchema } from '../lib/schema';
 import { site, waHref, payHref, reviewer, docName, doctorById, attending, filled } from '../data/site';
 import type { Lang } from '../data/types';
@@ -41,6 +42,17 @@ const cond = route.kind === 'condition' ? C.conditions.find((c) => c.key === rou
 const page = route.kind === 'page' ? C.pages.find((p) => p.key === route.key)! : null;
 const lp = route.kind === 'lp' ? C.landings.find((l) => l.key === route.key)! : null;
 const channel = route.kind === 'lp' ? route.channel : null;
+const guide = route.kind === 'guide' ? guideOf(lang, route.key)! : null;
+const isGuides = route.kind === 'guides';
+const GL = {
+  es: { index: 'Guías de proctología', indexLead: 'Guías médicas revisadas por proctólogas de la Clínica Proctológica de Lima, con referencias a guías clínicas y estudios. Cada una explica qué es, cómo se reconoce, qué opciones hay y cuándo consultar.', short: 'Respuesta corta', key: 'Puntos clave', read: 'min de lectura', updated: 'Actualizado', related: 'Sigue leyendo', moreOn: 'Página de la consulta', other: 'Otros temas', disclaimer: 'Esta guía es informativa y no reemplaza una consulta médica. Si tienes sangrado abundante, fiebre o dolor intenso, acude a urgencias.' },
+  en: { index: 'Colorectal health guides', indexLead: 'Medical guides reviewed by proctologists at Clínica Proctológica de Lima, with references to clinical guidelines and studies. Each one covers what it is, how to recognize it, your options and when to see a specialist.', short: 'Short answer', key: 'Key takeaways', read: 'min read', updated: 'Updated', related: 'Keep reading', moreOn: 'Consultation page', other: 'Other topics', disclaimer: 'This guide is for information only and does not replace a medical visit. If you have heavy bleeding, fever or severe pain, go to the emergency room.' },
+  fr: { index: 'Guides de proctologie', indexLead: 'Des guides médicaux relus par des proctologues de la Clínica Proctológica de Lima, avec des références aux recommandations et aux études. Chacun explique de quoi il s’agit, comment le reconnaître, les options et quand consulter.', short: 'En bref', key: 'À retenir', read: 'min de lecture', updated: 'Mis à jour', related: 'À lire aussi', moreOn: 'Page de la consultation', other: 'Autres sujets', disclaimer: 'Ce guide est informatif et ne remplace pas une consultation. En cas de saignement abondant, de fièvre ou de douleur intense, rendez-vous aux urgences.' },
+}[lang];
+const gDoc = guide ? doctorById(guide.reviewer) : null;
+const gCond = guide && guide.condition ? C.conditions.find((c) => c.key === guide.condition) : null;
+const gRelated: Guide[] = guide ? [...guidesOf(lang).filter((g) => g.key !== guide.key && g.condition && g.condition === guide.condition), ...guidesOf(lang).filter((g) => g.key !== guide.key && g.condition !== guide.condition)].slice(0, 4) : [];
+const guideGroups = isGuides ? [...C.conditions.map((c) => ({ label: c.navLabel, items: guidesOf(lang).filter((g) => g.condition === c.key) })), { label: GL.other, items: guidesOf(lang).filter((g) => !g.condition || !C.conditions.some((c) => c.key === g.condition)) }].filter((x) => x.items.length) : [];
 
 let title = '', description = '', schema: unknown = null, noindex = false;
 if (cond) {
@@ -57,6 +69,15 @@ if (cond) {
   const g = lp.google, m = lp.meta, t = lp.tiktok;
   title = channel === 'g' ? g.title : channel === 'm' ? m.title : t.title;
   description = channel === 'g' ? g.lead : channel === 'm' ? m.text : t.text;
+}
+if (guide && gDoc) {
+  title = guide.title; description = guide.description;
+  const idx = { name: GL.index, url: new URL(guidesHref(lang), site.url).href };
+  schema = buildSchema({ lang, url, title, description, type: 'MedicalWebPage', about: gCond?.navLabel, faqs: guide.faqs, crumbs: [home, idx, { name: guide.h1, url }], physicians: [gDoc], reviewedBy: gDoc, lastReviewed: guide.updated ?? guide.date,
+    article: { headline: guide.h1, datePublished: guide.date, dateModified: guide.updated ?? guide.date, wordCount: guide.words, citations: guide.refs, keywords: guide.keyword } });
+} else if (isGuides) {
+  title = `${GL.index} | ${site.name}`; description = GL.indexLead.slice(0, 158);
+  schema = buildSchema({ lang, url, title, description, crumbs: [home, { name: GL.index, url }] });
 }
 const relCond = lp && LP_CONDITION[lp.key] ? C.conditions.find((c) => c.key === LP_CONDITION[lp.key])! : null;
 const more = { es: 'Más información', en: 'Learn more', fr: 'En savoir plus' }[lang];
@@ -116,6 +137,16 @@ const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
     <h2 class="mt-12 text-2xl sm:text-3xl">{ui.howTitle}</h2>
     <Steps ui={ui} title={false} />
     <Sections sections={cond.sections} />
+    {guidesOf(lang).some((g) => g.condition === cond.key) && (
+      <section class="py-8" aria-labelledby="guias-rel">
+        <h2 id="guias-rel" class="mb-4 text-2xl sm:text-3xl">{GL.index}</h2>
+        <ul class="grid gap-3 sm:grid-cols-2">
+          {guidesOf(lang).filter((g) => g.condition === cond.key).map((g) => (
+            <li><a href={guideHref(lang, g.key)} class="card block h-full text-ink no-underline transition hover:border-brand hover:shadow-md"><span class="block font-serif text-lg font-semibold">{g.h1}</span><span class="mt-1 block text-sm text-brand">{g.minutes} {GL.read} →</span></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
     <Team lang={lang} title={ui.whoTitle} />
     <PriceBox ui={ui} wa={wa} />
     <Faq faqs={cond.faqs} title={ui.faqTitle} />
@@ -195,6 +226,77 @@ const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
     {(page.key === 'faq' || isLegal) && <Sections sections={page.sections} />}
     {page.faqs && page.faqs.length > 0 && <Faq faqs={page.faqs} title={ui.faqTitle} />}
     {!isLegal && <Cta ui={ui} wa={wa} />}
+  </div>
+)}
+
+{guide && gDoc && (
+  <article class="wrap">
+    <nav class="pt-6 text-sm text-muted" aria-label="Breadcrumb"><a href={prefix(lang)}>{ui.breadcrumbHome}</a> › <a href={guidesHref(lang)}>{GL.index}</a> › <span>{guide.h1}</span></nav>
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div class="max-w-3xl">
+        <header class="py-8">
+          {gCond && <p class="eyebrow mb-2"><a class="no-underline" href={conditionHref(lang, gCond.key)}>{gCond.navLabel}</a></p>}
+          <h1 class="mb-4 text-3xl sm:text-5xl">{guide.h1}</h1>
+          <div class="flex items-center gap-3 text-sm text-muted">
+            {gDoc.photo && <img src={gDoc.photo} alt="" width="44" height="44" class="h-11 w-11 rounded-full object-cover object-top" />}
+            <p>{ui.reviewedBy} <strong class="text-ink">{docName(gDoc, lang)}</strong>{filled(gDoc.cmp) && ` (CMP ${gDoc.cmp}${filled(gDoc.rne) ? ` · RNE ${gDoc.rne}` : ''})`}<br />{GL.updated}: <time datetime={guide.updated ?? guide.date}>{fmtDate(guide.updated ?? guide.date)}</time> · {guide.minutes} {GL.read}</p>
+          </div>
+        </header>
+        <section class="mb-8 rounded-2xl border-2 border-brand bg-brand-soft p-5 sm:p-6" aria-label={GL.short}>
+          <h2 class="mb-2 font-sans text-lg font-bold">{GL.short}</h2>
+          <p class="mb-4">{guide.summary}</p>
+          <h3 class="mb-2 font-sans text-base font-bold">{GL.key}</h3>
+          <ul class="space-y-1.5 text-[15px]">{guide.takeaways.map((t) => <li class="flex gap-2"><span class="mt-1 text-brand"><Icon name="check" size={16} /></span><span set:html={t} /></li>)}</ul>
+        </section>
+        <div class="prose-po"><guide.Content /></div>
+        <Faq faqs={guide.faqs} title={ui.faqTitle} />
+        <section class="py-6 text-sm text-muted">
+          <h2 class="mb-2 font-sans text-base font-bold text-ink">{ui.refsTitle}</h2>
+          <ol class="list-decimal space-y-1 pl-5">{guide.refs.map((r) => <li><a href={r.url} target="_blank" rel="noopener nofollow">{r.label}</a></li>)}</ol>
+          <p class="mt-4">{GL.disclaimer}</p>
+        </section>
+      </div>
+      <aside class="space-y-4 lg:sticky lg:top-24 lg:self-start lg:py-8">
+        <div class="card bg-brand-soft">
+          <p class="mb-1 font-serif text-xl font-semibold">{ui.ctaTitle}</p>
+          <p class="mb-4 text-[15px] text-muted">{priceTag}</p>
+          <a href={wa} {...ext(wa)} class="btn w-full"><Icon name="whatsapp" />{ui.whatsappCta}</a>
+          {gCond && <a href={conditionHref(lang, gCond.key)} class="btn-out mt-2 w-full">{GL.moreOn}</a>}
+        </div>
+        {gRelated.length > 0 && (
+          <div class="card">
+            <p class="mb-2 font-sans font-bold">{GL.related}</p>
+            <ul class="space-y-2 text-[15px]">{gRelated.map((g) => <li><a href={guideHref(lang, g.key)}>{g.h1}</a></li>)}</ul>
+          </div>
+        )}
+      </aside>
+    </div>
+    <Cta ui={ui} wa={wa} />
+  </article>
+)}
+
+{isGuides && (
+  <div class="wrap">
+    <nav class="pt-6 text-sm text-muted" aria-label="Breadcrumb"><a href={prefix(lang)}>{ui.breadcrumbHome}</a> › <span>{GL.index}</span></nav>
+    <header class="max-w-3xl py-8">
+      <h1 class="mb-4 text-3xl sm:text-5xl">{GL.index}</h1>
+      <p class="text-lg text-muted">{GL.indexLead}</p>
+    </header>
+    {guideGroups.map((grp) => (
+      <section class="mb-10">
+        <h2 class="mb-4 text-2xl">{grp.label}</h2>
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {grp.items.map((g) => (
+            <li><a href={guideHref(lang, g.key)} class="card block h-full text-ink no-underline transition hover:border-brand hover:shadow-md">
+              <span class="mb-1 block font-serif text-lg font-semibold">{g.h1}</span>
+              <span class="block text-[15px] text-muted">{g.description}</span>
+              <span class="mt-2 block text-sm font-semibold text-brand">{g.minutes} {GL.read} →</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <Cta ui={ui} wa={wa} />
   </div>
 )}
 

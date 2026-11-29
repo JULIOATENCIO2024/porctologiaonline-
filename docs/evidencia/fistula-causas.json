@@ -1,0 +1,27 @@
+{
+  "key": "fistula-causas",
+  "query": "anal fistula classification Parks cryptoglandular etiology diagnosis MRI clinical practice guideline",
+  "sources": [
+    { "label": "Ommer A, et al. Cryptoglandular Anal Fistulas [German S3 guideline]. Deutsches Ärzteblatt International, 2011.", "url": "https://consensus.app/papers/details/w:df5cf494-9631-4ce9-908b-f5108514c3d6/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Halligan S, et al. ESGAR consensus statement on the imaging of fistula-in-ano and other causes of anal sepsis. European Radiology, 2020.", "url": "https://consensus.app/papers/details/w:9dce7744-e1fd-4af0-af91-6f2e2b7c9f10/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Iqbal N, et al. The development of a minimum dataset for MRI reporting of anorectal fistula: a multi-disciplinary, expert consensus process. European Radiology, 2022.", "url": "https://consensus.app/papers/details/w:f8240b8c-4377-4311-9c40-af72b1e7e902/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Zhou Z, et al. Crohn's Disease-Associated and Cryptoglandular Fistulas: Differences and Similarities. Journal of Clinical Medicine, 2023.", "url": "https://consensus.app/papers/details/w:ea6e0c67-9bd3-4d5d-a2b4-668f3f4b3efc/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Gecse KB, et al. A global consensus on the classification, diagnosis and multidisciplinary treatment of perianal fistulising Crohn's disease. Gut, 2014.", "url": "https://consensus.app/papers/details/w:32cd83fb-8914-4919-ba13-089d3e4665bd/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Munster LJ, et al. Diagnosing Crohn's disease in presumed cryptoglandular perianal fistulas: an expert Delphi consensus on early identification of patients at risk of Crohn's disease in perianal fistulas (PREFAB). Journal of Crohn's and Colitis, 2025.", "url": "https://consensus.app/papers/details/w:7de4fed8-9363-4eed-b175-3d9044821878/?utm_source=claude_desktop", "type": "guideline" }
+  ],
+  "facts": [
+    { "fact": "A perianal fistula is an abnormal tunnel between the anal canal and the skin around the anus; most are cryptoglandular, meaning they start in an infected anal gland.", "source": 3 },
+    { "fact": "Cryptoglandular anal fistula occurs in about 2 per 10 000 people per year and is most common in young men.", "source": 0 },
+    { "fact": "The remaining fistulas arise mainly from Crohn's disease, trauma or cancer; a Crohn's fistula can even appear before the bowel disease is diagnosed.", "source": 3 },
+    { "fact": "Anal fistulas are classified by how the tunnel relates to the sphincter muscle (Parks classification); the indication for treatment is set by the history and physical examination.", "source": 0 },
+    { "fact": "Endoanal ultrasound and MRI have roughly the same diagnostic value and are useful additional tests for complex fistulas.", "source": 0 },
+    { "fact": "MRI is the gold standard for assessing anal fistula; reports should describe the Parks type, number of tracts, internal and external openings, the path through the sphincters and any extensions or collections.", "source": 2 },
+    { "fact": "A European radiology expert panel agreed 53 consensus statements on when and how to image fistula-in-ano and anal sepsis; diagnostic accuracy of MRI is potentially excellent but depends on competent acquisition and interpretation.", "source": 1 },
+    { "fact": "Improper treatment of an anal fistula can result in fecal incontinence and impaired quality of life; the risk is directly related to how much sphincter muscle is divided.", "source": 0 },
+    { "fact": "Crohn's-related and cryptoglandular fistulas may look similar but differ in complexity, treatment options and healing rate, so it is crucial to tell them apart.", "source": 3 },
+    { "fact": "Experts recommend screening every patient with a perianal fistula for Crohn's disease, with colonoscopy if a stool inflammation test (calprotectin) is 150 mcg/g or higher or if a major warning sign is present.", "source": 5 },
+    { "fact": "Warning signs that suggest Crohn's disease include unintentional weight loss, unexplained diarrhea, more than one internal opening, a fistula into the vagina or bladder, recurrence after healing, rectal inflammation and anal narrowing.", "source": 5 },
+    { "fact": "In Crohn's disease, drainage of any infection always comes first, and definitive surgical repair is only considered when there is no active inflammation in the bowel.", "source": 4 },
+    { "fact": "The highest diagnostic accuracy for Crohn's perianal fistulas is reached by combining several examination and imaging methods.", "source": 4 }
+  ]
+}

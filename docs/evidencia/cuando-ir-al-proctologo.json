@@ -1,0 +1,27 @@
+{
+  "key": "cuando-ir-al-proctologo",
+  "query": "benign anorectal disorders evaluation alarm symptoms referral colorectal surgeon digital rectal examination anoscopy",
+  "sources": [
+    { "label": "Parés D, et al. Management of Common Benign Anorectal Disease: What All Physicians Need to Know. The American Journal of Medicine, 2018.", "url": "https://consensus.app/papers/details/w:77cdbac5-1557-49d3-aba7-071083bf11e6/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Ortega Torrecilla N, et al. Acute anal pain. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:de31440d-db8e-464d-b434-b8b34d6f2800/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Bharucha AE, et al. An Evidence-Based Practical Review on Common Benign Anorectal Disorders: Hemorrhoids, Anal Fissure, Dyssynergic Defecation, and Fecal Incontinence. Gastroenterology, 2025.", "url": "https://consensus.app/papers/details/w:40af3cec-9334-4531-8c9a-6f62e84ee0fa/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Rao SSC, et al. Anorectal Disorders. Gastroenterology, 2026.", "url": "https://consensus.app/papers/details/w:ab3da7db-ccc4-4f88-8706-c67d6089f641/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Davis BR, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids. Diseases of the Colon & Rectum, 2018.", "url": "https://consensus.app/papers/details/w:b670bb3c-8143-4f5c-ab10-1eff35d4327e/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Brandler J, et al. Pretest and Post-test Probabilities of Diagnoses of Rectal Evacuation Disorders Based on Symptoms, Rectal Exam, and Basic Tests: a Systematic Review. Clinical Gastroenterology and Hepatology, 2019.", "url": "https://consensus.app/papers/details/w:b7ecf7dc-0696-44fd-8519-45b2377838f8/?utm_source=claude_desktop", "type": "systematic review" }
+  ],
+  "facts": [
+    { "fact": "Anal pain, rectal bleeding and discharge around the anus are highly prevalent symptoms; hemorrhoids, fissure, abscess, anal pain syndromes and anal itching are the most common causes.", "source": 0 },
+    { "fact": "Well-trained physicians can manage most benign anorectal problems initially and refer to a proctology specialist when specific criteria are met.", "source": 0 },
+    { "fact": "Up to 50% of the European population will experience anorectal symptoms at some point, and anorectal disorders account for about 15-20% of emergency referrals to general surgery.", "source": 1 },
+    { "fact": "A sudden painful lump suggests thrombosis; pain during or right after a bowel movement suggests a fissure; constant throbbing pain with fever suggests an abscess.", "source": 1 },
+    { "fact": "Seek urgent care for a prolapse that cannot be pushed back, uncontrolled pain, fever with anal pain, or rapidly spreading redness or skin discoloration, which may signal a dangerous infection.", "source": 1 },
+    { "fact": "Many symptoms can be wrongly attributed to hemorrhoids by patients and referring doctors, so it is important to confirm that hemorrhoids are really the source of the symptom.", "source": 4 },
+    { "fact": "A thorough digital rectal examination often reveals sphincter weakness or a defecation disorder; bowel habits are best evaluated with questionnaires.", "source": 2 },
+    { "fact": "Some patients need tests to rule out serious disease, assess anorectal function and identify structural problems such as a rectocele.", "source": 2 },
+    { "fact": "Treatment is applied stepwise, starting with lifestyle and diet changes, then office procedures, and reserving surgery for more severe disease.", "source": 2 },
+    { "fact": "Fecal incontinence is defined as recurrent uncontrolled passage of stool for 3 months and is evaluated with tests such as anorectal manometry, anal ultrasound and MRI.", "source": 3 },
+    { "fact": "Levator ani syndrome is anal pain lasting more than 30 minutes with tenderness of the pelvic floor muscle; proctalgia fugax lasts seconds to minutes; both are diagnosed only after other causes are excluded.", "source": 3 },
+    { "fact": "In 3364 patients with chronic constipation, objective tests showed a rectal evacuation disorder in 27.2% alone and combined with slow transit in another 16.6%, showing the value of specialist evaluation.", "source": 5 },
+    { "fact": "A digital rectal exam showing fewer than 2 signs of dyssynergia had 83.2% sensitivity for ruling out an evacuation disorder, highlighting the diagnostic value of the specialist examination.", "source": 5 }
+  ]
+}

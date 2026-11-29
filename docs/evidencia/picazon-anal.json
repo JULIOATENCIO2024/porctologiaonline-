@@ -1,0 +1,25 @@
+{
+  "key": "picazon-anal",
+  "query": "pruritus ani causes diagnosis management review idiopathic secondary",
+  "sources": [
+    { "label": "Dasan SLAM, et al. Treatment of persistent pruritus ani in a combined colorectal and dermatological clinic. British Journal of Surgery, 1999.", "url": "https://consensus.app/papers/details/w:7ef54c9f-e1ad-483e-af8e-a24554996c50/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Jones DJ. ABC of colorectal diseases. Pruritus ani. BMJ, 1992.", "url": "https://consensus.app/papers/details/w:8897809b-8481-45d2-9520-a7ad80fab7e7/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Lysy J, et al. Topical capsaicin—a novel and effective treatment for idiopathic intractable pruritus ani: a randomised, placebo controlled, crossover study. Gut, 2003.", "url": "https://consensus.app/papers/details/w:b9cf92b4-c308-4fb9-9c0b-a01f191c4584/?utm_source=claude_desktop", "type": "RCT" },
+    { "label": "Eyers AA, et al. Pruritus ani: is anal sphincter dysfunction important in aetiology? BMJ, 1979.", "url": "https://consensus.app/papers/details/w:facd9fea-9547-4309-b29f-08160834d083/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Weißhaar E, et al. European S2k Guideline on Chronic Pruritus. Acta Dermato-Venereologica, 2019.", "url": "https://consensus.app/papers/details/w:db940b00-aad1-41c6-a7ac-868b486d1760/?utm_source=claude_desktop", "type": "guideline" }
+  ],
+  "facts": [
+    { "fact": "Pruritus ani is intense itching around the anus; it is common, socially embarrassing and often poorly managed.", "source": 0 },
+    { "fact": "Most patients with anal itching have no single discernible cause; faecal contamination of the skin, irritant chemicals in stool and allergies to applied products have been implicated.", "source": 1 },
+    { "fact": "A minority have a recognisable anal condition such as fissure, fistula, warts, skin tags, prolapsing hemorrhoids or rectal prolapse; anything that makes wiping difficult can leave irritating stool particles on the skin.", "source": 1 },
+    { "fact": "Threadworms, pubic lice, scabies and fungal infections are easily treatable but easily overlooked causes of anal itching; it can also be part of a skin disease such as psoriasis or lichen planus.", "source": 1 },
+    { "fact": "In 40 patients assessed jointly by colorectal surgeons and dermatologists, 34 had a recognisable skin disease, and 18 had a positive patch test, often showing contact allergy to the creams they had been using.", "source": 0 },
+    { "fact": "All 40 patients in that combined clinic improved or resolved with treatment targeted at the cause found, and only 2 needed surgery.", "source": 0 },
+    { "fact": "In patients with itching but no anal disease, the anal sphincter relaxed more readily when the rectum filled, which may allow minor soiling that triggers the itch.", "source": 3 },
+    { "fact": "Itching is typically worse with friction and a warm, moist environment; both poor hygiene and over-cleaning with soap can contribute.", "source": 2 },
+    { "fact": "Recommended care: clean gently with water after bowel movements, dry gently (for example with a hair dryer), use a soap substitute and avoid synthetic underwear that traps sweat.", "source": 2 },
+    { "fact": "In a randomized crossover trial of 44 patients with severe, unexplained anal itching, 31 obtained relief with a prescription topical anti-itch treatment versus none with placebo.", "source": 2 },
+    { "fact": "A chronic itch lasting more than 6 weeks needs a precise diagnostic work-up, including a full skin examination of the anogenital area and, when the cause is unclear, a rectal examination.", "source": 4 },
+    { "fact": "About one in five people in the general population suffers from chronic itch at some point, with a 12-month incidence of 7%; it can come from skin, systemic, neurological or psychological conditions or from medications.", "source": 4 }
+  ]
+}

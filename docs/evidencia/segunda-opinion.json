@@ -1,0 +1,25 @@
+{
+  "key": "segunda-opinion",
+  "query": "second opinion surgery change in diagnosis or treatment recommendation telemedicine surgical consultation outcomes",
+  "sources": [
+    { "label": "Payne VL, et al. Patient-Initiated Second Opinions: Systematic Review of Characteristics and Impact on Diagnosis, Treatment, and Satisfaction. Mayo Clinic Proceedings, 2014.", "url": "https://consensus.app/papers/details/w:de9ebc62-2288-438c-8d52-705a625966ba/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Greenfield G, et al. Patient-initiated second medical consultations—patient characteristics and motivating factors, impact on care and satisfaction: a systematic review. BMJ Open, 2021.", "url": "https://consensus.app/papers/details/w:f5e3cce4-79bc-470b-8981-e294f76160b8/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Lipitz-Snyderman A, et al. Clinical value of second opinions in oncology: A retrospective review of changes in diagnosis and treatment recommendations. Cancer Medicine, 2023.", "url": "https://consensus.app/papers/details/w:688a88aa-f566-4c00-affb-ed7fc92a6e01/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Crawford AM, et al. Telemedicine visits generate accurate surgical plans across orthopaedic subspecialties. Archives of Orthopaedic and Trauma Surgery, 2021.", "url": "https://consensus.app/papers/details/w:e377935b-cca3-47ba-91b7-9c827a2923f0/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Fahey EJ, et al. Telemedicine in Orthopedic Surgery: A Systematic Review of Current Evidence. Telemedicine Journal and e-Health, 2022.", "url": "https://consensus.app/papers/details/w:64dd26b9-01e5-4c2c-89b4-8c0413db45dc/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Kedar I, et al. Internet based consultations to transfer knowledge for patients requiring specialised care: retrospective case review. BMJ, 2003.", "url": "https://consensus.app/papers/details/w:f0b098e1-9902-46f8-9dfd-1ca6f8c22f75/?utm_source=claude_desktop", "type": "cohort" }
+  ],
+  "facts": [
+    { "fact": "A second opinion usually confirms the original diagnosis or treatment, but 10% to 62% of second opinions lead to a major change in diagnosis, treatment or prognosis.", "source": 0 },
+    { "fact": "Patients more often receive different advice about treatment than about the diagnosis itself.", "source": 0 },
+    { "fact": "Common reasons to seek a second opinion are confirming a diagnosis or treatment, dissatisfaction with a consultation, wanting more information, persistent symptoms or complications; patients generally find second opinions valuable.", "source": 0 },
+    { "fact": "A 2021 systematic review of 33 studies found that discrepancies between first and second opinions could have a major impact on patient outcomes in up to 58% of cases.", "source": 1 },
+    { "fact": "People seeking second opinions mainly want more information or reassurance about their diagnosis or treatment; the impact varies considerably between specialties.", "source": 1 },
+    { "fact": "In 120 surgical-oncology second-opinion cases, more changes reduced or avoided surgery (21 cases) than added or extended it (6 cases), lowering expected short- and long-term morbidity.", "source": 2 },
+    { "fact": "Second opinions more often offered treatment de-escalation than escalation, and 2 of 120 patients had worse expected short-term outcomes from seeking one.", "source": 2 },
+    { "fact": "Among 303 patients scheduled for surgery after a telemedicine visit, the surgical plan changed after the in-person visit in only 4% of cases.", "source": 3 },
+    { "fact": "A systematic review of 41 telemedicine studies in orthopaedic surgery found outcomes non-inferior or similar to in-person care in most comparisons, high patient satisfaction and lower costs.", "source": 4 },
+    { "fact": "Internet-based specialist consultations produced new treatment recommendations in 90% of cases and changed the diagnosis in 5%, with an average turnaround of 6.8 working days versus 19 days to see a comparable specialist.", "source": 5 },
+    { "fact": "The literature on patient-initiated second opinions is limited, and standardized methods are needed to measure their value.", "source": 0 }
+  ]
+}

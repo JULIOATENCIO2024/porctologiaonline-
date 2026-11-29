@@ -1,0 +1,27 @@
+{
+  "key": "fistula-cirugia",
+  "query": "anal fistula surgery fistulotomy seton LIFT advancement flap healing recurrence incontinence guideline",
+  "sources": [
+    { "label": "Williams JG, et al. The Treatment of Anal Fistula: ACPGBI Position Statement. Colorectal Disease, 2007.", "url": "https://consensus.app/papers/details/w:a91a50f9-72af-43ea-a153-f799ea1a92e8/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Ommer A, et al. Cryptoglandular Anal Fistulas [German S3 guideline]. Deutsches Ärzteblatt International, 2011.", "url": "https://consensus.app/papers/details/w:df5cf494-9631-4ce9-908b-f5108514c3d6/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Jacob TJK, et al. Surgical intervention for anorectal fistula. Cochrane Database of Systematic Reviews, 2010.", "url": "https://consensus.app/papers/details/w:21761c05-8e90-4538-a622-e3861f4c85e8/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Wang Q, et al. The best surgical strategy for anal fistula based on a network meta-analysis. Oncotarget, 2017.", "url": "https://consensus.app/papers/details/w:24889985-a928-49bf-8370-3c5560a5949e/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Barakat KE, et al. A Randomized Prospective Comparative Study Between Traditional Fistulotomy, Lift With Laser Ablation, and Open Lift Followed by Laser for Treatment of Transsphincteric Perianal Fistula. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:e12c90d2-9e1c-4a86-8e64-6bc97cda86c2/?utm_source=claude_desktop", "type": "RCT" },
+    { "label": "Correa Bonito A, et al. Female Trans-Sphincteric Anterior Anal Fistula: Still an Unsolved Problem—Results from a Nationwide Cohort Study. Journal of Clinical Medicine, 2025.", "url": "https://consensus.app/papers/details/w:56d25a08-d468-444f-81b7-b142476829a9/?utm_source=claude_desktop", "type": "cohort" }
+  ],
+  "facts": [
+    { "fact": "Anal fistula usually causes pain and discharge of pus from an external opening, continuous or intermittent, and can make the patient's life a misery.", "source": 0 },
+    { "fact": "The key to successful treatment is to eradicate the primary tract; in most patients this is done by laying the fistula open (fistulotomy).", "source": 0 },
+    { "fact": "When fistulotomy could disturb continence, other options include a seton, advancement flap procedures or occluding the tract with biological materials.", "source": 0 },
+    { "fact": "Only superficial fistulas should be laid open; all high anal fistulas should be treated with a sphincter-saving procedure, because the risk of incontinence rises with the amount of sphincter muscle divided.", "source": 1 },
+    { "fact": "The various sphincter-saving flap repairs give roughly similar results, while plugging the tract with biomaterials has a lower cure rate.", "source": 1 },
+    { "fact": "A Cochrane review found no major difference in recurrence between most surgical techniques; flap repairs and fibrin-glue sealing were associated with low incontinence rates.", "source": 2 },
+    { "fact": "A network meta-analysis of 20 randomized trials (1663 patients) found that a seton was the best option to avoid incontinence, but it did not shorten healing or reduce recurrence.", "source": 3 },
+    { "fact": "In a randomized trial of 180 patients with transsphincteric fistula, fistulotomy healed 98.1% with 1.9% recurrence, but incontinence occurred in 13% versus about 2% after LIFT-based techniques.", "source": 4 },
+    { "fact": "LIFT (ligation of the intersphincteric fistula tract) with laser had less pain and faster healing (about 28 versus 45 days) than fistulotomy but more recurrence (26.4%).", "source": 4 },
+    { "fact": "In a nationwide cohort of 139 women with anterior transsphincteric fistula, healing was 87.8% after fistulotomy versus 51.8% after sphincter-preserving techniques; overall postoperative incontinence was 12.6%, and 25% in higher fistulas.", "source": 5 },
+    { "fact": "Not smoking was a protective factor for healing after fistula surgery, and obesity was a risk factor for incontinence.", "source": 5 },
+    { "fact": "Anal sepsis and fistula can arise in association with Crohn's disease, HIV infection, previous pouch surgery, cancer and tuberculosis, which changes the treatment approach.", "source": 0 },
+    { "fact": "Complex fistulas are assessed by digital examination and, when needed, ultrasound and/or MRI before choosing the operation.", "source": 0 }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": "hemorroides-internas",
+  "query": "internal hemorrhoids Goligher grade prolapse treatment by grade guideline",
+  "sources": [
+    { "label": "Van Tol RR, et al. European Society of ColoProctology: guideline for haemorrhoidal disease. Colorectal Disease, 2020.", "url": "https://consensus.app/papers/details/w:808b1e3a-df54-4fdb-bad2-9267fec57373/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Brillantino A, et al. The Italian Unitary Society of Colon-Proctology (SIUCP) guidelines for the management of acute and chronic hemorrhoidal disease. Annals of Coloproctology, 2024.", "url": "https://consensus.app/papers/details/w:f0ea98c9-3cdc-40b4-bf37-4bd26d404219/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Higuero T, et al. Guidelines for the treatment of hemorrhoids (short report) [SNFCP]. Journal of Visceral Surgery, 2016.", "url": "https://consensus.app/papers/details/w:3f4cc1ad-3be4-4d07-ad44-ea7b8a49141e/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Qureshi W, et al. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clinical Gastroenterology and Hepatology, 2026.", "url": "https://consensus.app/papers/details/w:b28cd472-d214-4166-abb5-7290659af154/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Ashburn JH. Hemorrhoidal Disease: A Review. JAMA, 2025.", "url": "https://consensus.app/papers/details/w:15bf4251-d7dd-40c2-a75b-51d2e5ba20b3/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Simillis C, et al. Systematic review and network meta-analysis comparing clinical outcomes and effectiveness of surgical treatments for haemorrhoids. British Journal of Surgery, 2015.", "url": "https://consensus.app/papers/details/w:a8c103de-0267-4d2d-974e-998ab4e5895e/?utm_source=claude_desktop", "type": "meta-analysis" }
+  ],
+  "facts": [
+    { "fact": "Internal hemorrhoids originate above the dentate line and may cause rectal bleeding, discomfort and tissue prolapse from the anal canal.", "source": 4 },
+    { "fact": "Prolapse is graded I (stays in the anal canal), II (comes out and goes back on its own), III (must be pushed back by hand) and IV (cannot be pushed back).", "source": 4 },
+    { "fact": "Conservative treatment is the first-line approach for grade 1 and 2 prolapse, and a temporary bridge to surgery for grades 3 and 4.", "source": 1 },
+    { "fact": "The French national guideline (SNFCP) advises that medical treatment including dietary fiber should always be offered first, with office procedures only if it fails, except for grade III or higher prolapse.", "source": 2 },
+    { "fact": "Rubber band ligation resolves symptoms in 89% of patients, although repeat banding is needed in up to 20%.", "source": 4 },
+    { "fact": "Sclerotherapy works in the short term in 70-85% of patients but gives long-term remission in only one third; infrared coagulation achieves 70-80% success in reducing bleeding and prolapse.", "source": 4 },
+    { "fact": "For grade I and II hemorrhoids, rubber band ligation is the treatment of choice, with a better response and less recurrence than sclerotherapy or infrared coagulation.", "source": 0 },
+    { "fact": "Infrared coagulation may be the first option for bleeding grade I hemorrhoids because it causes less pain and fewer complications.", "source": 0 },
+    { "fact": "For grade III and IV hemorrhoids, hemorrhoidectomy remains the treatment of choice; stapled hemorrhoidopexy is generally less effective, especially in grade IV.", "source": 0 },
+    { "fact": "For grade 2 prolapse, non-excisional procedures such as artery ligation with mucopexy, laser hemorrhoidoplasty and stapled hemorrhoidopexy may be first-line options.", "source": 1 },
+    { "fact": "Grade 4 internal hemorrhoids require surgical hemorrhoidectomy.", "source": 3 },
+    { "fact": "Excisional hemorrhoidectomy has a low recurrence rate (2-10%) but a longer recovery (9-14 days).", "source": 4 },
+    { "fact": "A network meta-analysis of 98 trials (7827 patients) found open and closed hemorrhoidectomy cause more complications and slower recovery but fewer recurrences, while dearterialization and stapled techniques hurt less but recur more.", "source": 5 },
+    { "fact": "In patients with cirrhosis, hemorrhoids must be distinguished from rectal varices; with significant clotting problems, infrared coagulation is preferred to banding.", "source": 3 }
+  ]
+}

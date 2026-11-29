@@ -1,0 +1,26 @@
+{
+  "key": "fisura-tratamiento",
+  "query": "acute anal fissure conservative treatment fiber sitz bath topical therapy healing rates",
+  "sources": [
+    { "label": "Cross KLR, et al. The Association of Coloproctology of Great Britain and Ireland guideline on the management of anal fissure. Colorectal Disease, 2023.", "url": "https://consensus.app/papers/details/w:f3338187-382b-4cbf-954a-6bd782ed3b24/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Nelson RL. Non surgical therapy for anal fissure. Cochrane Database of Systematic Reviews, 2006.", "url": "https://consensus.app/papers/details/w:9d40cd40-81fa-4058-8e0d-f0aea9fb5556/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Jensen SL. Treatment of first episodes of acute anal fissure: prospective randomised study of lignocaine ointment versus hydrocortisone ointment or warm sitz baths plus bran. BMJ, 1986.", "url": "https://consensus.app/papers/details/w:8e36343b-5e1d-4a8b-b4ce-6446945ab515/?utm_source=claude_desktop", "type": "RCT" },
+    { "label": "Steele SR, et al. Systematic review: the treatment of anal fissure. Alimentary Pharmacology & Therapeutics, 2006.", "url": "https://consensus.app/papers/details/w:be4ee669-5827-4ff5-abab-b3d6d911eff9/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Gilani A, et al. Chronic anal fissure in adults. BMJ, 2022.", "url": "https://consensus.app/papers/details/w:521aff12-5f5a-4211-8291-83d7b4000117/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Dulskas A, et al. Global Management of Anal Fissure: Results from the ISUCRS 2022 Snapshot Audit. Journal of Clinical Medicine, 2026.", "url": "https://consensus.app/papers/details/w:78862b4c-ea9d-45ea-ad53-5570f34e2f3f/?utm_source=claude_desktop", "type": "cohort" }
+  ],
+  "facts": [
+    { "fact": "Anal fissure is one of the most common causes of anal pain and bleeding, with an incidence of 1.1 per 1000 person-years and an average lifetime risk of 7.8%.", "source": 5 },
+    { "fact": "A fissure typically causes severe, sharp pain during bowel movements and significant pain afterwards, often with a little bright red blood.", "source": 4 },
+    { "fact": "Red flag: a fissure that is irregular, multiple, recurrent, non-healing or located to the side should prompt a search for other causes such as inflammatory bowel disease or cancer.", "source": 4 },
+    { "fact": "In a randomized trial of first-episode acute fissures, warm sitz baths plus unprocessed bran healed 87% of fissures in 3 weeks and relieved symptoms faster than a numbing ointment (60% healed) or an anti-inflammatory ointment.", "source": 2 },
+    { "fact": "Fissures should be treated early in primary care with diet changes, laxatives and a prescription topical treatment that relaxes the sphincter; if this fails after 6 to 8 weeks, referral to a specialist is advised.", "source": 0 },
+    { "fact": "Pain relief and sitz baths may be considered for all patients; sitz baths are safe and improve satisfaction, although evidence that they improve healing is conflicting.", "source": 0 },
+    { "fact": "Explaining the vicious cycle of pain, sphincter spasm and constipation helps patients stick to a sustained period of treatment; combining topical treatment with stool softeners or fiber should be considered.", "source": 0 },
+    { "fact": "When topical treatment fails, an injection that relaxes the sphincter muscle heals about two out of three fissures, with negligible risk of long-term continence problems, although temporary loss of control of gas can occur.", "source": 0 },
+    { "fact": "A Cochrane review of 75 randomized trials (5031 participants) found topical sphincter-relaxing treatment heals fissures only marginally better than placebo (48.9% versus 35.5%), and about half of those healed later relapse.", "source": 1 },
+    { "fact": "No medical therapy came close to the efficacy of surgical sphincterotomy, but none of the medical therapies carried a risk of incontinence.", "source": 1 },
+    { "fact": "Because medical treatment does not permanently affect continence, a trial of topical or injection treatment with adequate fluid and fiber is reasonable; surgery can be offered first to patients with severe pain and no incontinence risk factors.", "source": 3 },
+    { "fact": "In a global audit of 302 patients from 21 countries, 78% were treated conservatively and 22% surgically; at 8 weeks, 73% of conservatively treated and 88% of surgically treated patients were healed or symptom-free.", "source": 5 }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": "condilomas-tratamiento",
+  "query": "anogenital warts treatment surgical excision cryotherapy ablation clearance recurrence systematic review guideline",
+  "sources": [
+    { "label": "Gilson RJC, et al. 2019 IUSTI-Europe guideline for the management of anogenital warts. Journal of the European Academy of Dermatology and Venereology, 2020.", "url": "https://consensus.app/papers/details/w:bd26d6dd-a993-491a-9fc8-aa5e1ec90130/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Nugent D, et al. British association for sexual health and HIV national guideline for the management of anogenital warts in adults (2024). International Journal of STD & AIDS, 2024.", "url": "https://consensus.app/papers/details/w:9e0337a6-34be-4b28-8aaf-230e480a0715/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Barton S, et al. Effectiveness of topical and ablative therapies in treatment of anogenital warts: a systematic review and network meta-analysis. BMJ Open, 2019.", "url": "https://consensus.app/papers/details/w:529463fd-56cf-44a7-aa73-15b349ff87d3/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Bertolotti A, et al. Cryotherapy to treat anogenital warts in nonimmunocompromised adults: Systematic review and meta-analysis. Journal of the American Academy of Dermatology, 2017.", "url": "https://consensus.app/papers/details/w:844e7deb-a27a-464a-91cf-1143cdb3a814/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Park IU, et al. Human Papillomavirus and Genital Warts: A Review of the Evidence for the 2015 Centers for Disease Control and Prevention Sexually Transmitted Diseases Treatment Guidelines. Clinical Infectious Diseases, 2015.", "url": "https://consensus.app/papers/details/w:daba2794-a85f-45c9-90dc-f7f7b1161a47/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Stern PL, et al. Therapy of Human Papillomavirus-Related Disease. Vaccine, 2012.", "url": "https://consensus.app/papers/details/w:e3ee1002-76c9-4e2a-98dc-6d9c0c2ffe10/?utm_source=claude_desktop", "type": "review" }
+  ],
+  "facts": [
+    { "fact": "HPV types 6 and 11 cause more than 95% of anogenital warts; despite a vaccine that prevents them, warts remain a frequent health problem.", "source": 0 },
+    { "fact": "The European IUSTI guideline grades its recommendations on diagnosis, treatment, follow-up and advice to patients, and includes updated evidence on the impact of HPV vaccination on the incidence of warts.", "source": 0 },
+    { "fact": "The British BASHH 2024 guideline covers warts on the genitals, perianal skin and inside the anal canal in people aged 16 or older.", "source": 1 },
+    { "fact": "A network meta-analysis of 37 randomized trials found carbon dioxide laser was the most effective treatment for complete clearance of anogenital warts at the end of treatment.", "source": 2 },
+    { "fact": "Of all treatments evaluated, surgical excision was the most effective at minimising the risk of the warts coming back.", "source": 2 },
+    { "fact": "Overall, the quality of evidence on wart treatments is low and few trials compare treatments head to head.", "source": 2 },
+    { "fact": "Cryotherapy (freezing) was as effective as common prescription topical treatments and is an acceptable first-line option; electrosurgery cleared warts slightly better (risk ratio 0.80).", "source": 3 },
+    { "fact": "Cryotherapy caused more immediate redness, stinging or pain needing oral pain relief, but fewer skin erosions.", "source": 3 },
+    { "fact": "Provider-administered options include freezing, chemical application in the clinic and surgical removal, which has the highest initial clearance rate; patient-applied prescription creams are another option.", "source": 5 },
+    { "fact": "Even after successful treatment, warts recur in 30-40% of cases.", "source": 5 },
+    { "fact": "Most sexually active people will have detectable HPV at least once in their lifetime; about 14 million people are infected each year in the United States.", "source": 4 },
+    { "fact": "Laser or electrocautery for warts should be performed in ventilated rooms with standard precautions to protect healthcare workers from possible HPV transmission.", "source": 4 },
+    { "fact": "An annual digital anorectal examination may help detect anal cancer early in people living with HIV and in HIV-negative men who have sex with men.", "source": 4 },
+    { "fact": "HPV vaccine is recommended for men who have sex with men, people living with HIV and immunocompromised people through age 26.", "source": 4 }
+  ]
+}

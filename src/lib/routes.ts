@@ -7,6 +7,7 @@ import * as frC from '../content/fr/conditions';
 import * as esP from '../content/es/pages';
 import * as enP from '../content/en/pages';
 import * as frP from '../content/fr/pages';
+import { guides, GUIDE_BASE } from './guides';
 
 export const LANGS: Lang[] = ['es', 'en', 'fr'];
 export const HTML_LANG: Record<Lang, string> = { es: 'es', en: 'en-US', fr: 'fr' };
@@ -25,7 +26,9 @@ export type Channel = 'g' | 'm' | 't';
 export type Route =
   | { kind: 'page'; lang: Lang; key: Page['key']; path: string }
   | { kind: 'condition'; lang: Lang; key: Condition['key']; path: string }
-  | { kind: 'lp'; lang: Lang; key: Landing['key']; channel: Channel; path: string };
+  | { kind: 'lp'; lang: Lang; key: Landing['key']; channel: Channel; path: string }
+  | { kind: 'guide'; lang: Lang; key: string; path: string }
+  | { kind: 'guides'; lang: Lang; key: 'index'; path: string };
 
 const lpSlug = (l: Landing, ch: Channel) => (ch === 'g' ? l.slugG : ch === 'm' ? l.slugM : l.slugT);
 
@@ -39,8 +42,18 @@ export const routes: Route[] = LANGS.flatMap((lang) => {
       const s = lpSlug(l, ch);
       if (s) r.push({ kind: 'lp', lang, key: l.key, channel: ch, path: href(lang, `lp/${ch}/${s}`) });
     }
+  if (guides.some((g) => g.lang === lang)) {
+    r.push({ kind: 'guides', lang, key: 'index', path: href(lang, GUIDE_BASE[lang]) });
+    for (const g of guides.filter((x) => x.lang === lang)) r.push({ kind: 'guide', lang, key: g.key, path: href(lang, `${GUIDE_BASE[lang]}/${g.slug}`) });
+  }
   return r;
 });
+
+export const guidesHref = (lang: Lang) => href(lang, GUIDE_BASE[lang]);
+export const guideHref = (lang: Lang, key: string) => {
+  const g = guides.find((x) => x.lang === lang && x.key === key);
+  return g ? href(lang, `${GUIDE_BASE[lang]}/${g.slug}`) : guidesHref(lang);
+};
 
 // Rutas equivalentes en los otros idiomas (para hreflang y el selector ES/EN/FR).
 export const alternates = (r: Route): Partial<Record<Lang, string>> => {
@@ -69,4 +82,4 @@ export const LP_CONDITION: Partial<Record<Landing['key'], Condition['key']>> = {
 };
 
 // Etiqueta corta para el mensaje de WhatsApp: «lp-g-fisura» (BUILD §4). Sin síntomas.
-export const lpTag = (r: Route) => (r.kind === 'lp' ? `lp-${r.channel}-${r.key}` : r.kind === 'condition' ? `web-${r.key}` : `web-${r.key}`);
+export const lpTag = (r: Route) => (r.kind === 'lp' ? `lp-${r.channel}-${r.key}` : r.kind === 'guide' ? `guia-${r.key}` : `web-${r.key}`);

@@ -1,0 +1,27 @@
+{
+  "key": "fisura-cronica",
+  "query": "chronic anal fissure lateral internal sphincterotomy healing incontinence guideline",
+  "sources": [
+    { "label": "Cross KLR, et al. The Association of Coloproctology of Great Britain and Ireland guideline on the management of anal fissure. Colorectal Disease, 2023.", "url": "https://consensus.app/papers/details/w:f3338187-382b-4cbf-954a-6bd782ed3b24/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Roelandt PR, et al. Belgian consensus guideline on the management of anal fissures. Acta Gastro-Enterologica Belgica, 2024.", "url": "https://consensus.app/papers/details/w:ef162163-6cad-42ff-991e-6f865ada9233/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Jin JZ, et al. A systematic review and network meta-analysis comparing treatments for anal fissure. Surgery, 2022.", "url": "https://consensus.app/papers/details/w:4001c0d2-11e3-43d6-bdbd-193be4ed373f/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Nelson RL. Operative procedures for fissure in ano. Cochrane Database of Systematic Reviews, 2001.", "url": "https://consensus.app/papers/details/w:0721aee1-a2b1-4eb1-acc7-8aede44c3d5b/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Khubchandani IT, et al. Sequelae of internal sphincterotomy for chronic fissure in ano. British Journal of Surgery, 1989.", "url": "https://consensus.app/papers/details/w:0a3ff9a6-ee47-4236-acf3-6d59faa0668b/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Pérez-Miranda M, et al. Treatment of Chronic Anal Fissure. New England Journal of Medicine, 1998.", "url": "https://consensus.app/papers/details/w:4d3d2c5b-a6aa-48eb-bf56-216f420ab622/?utm_source=claude_desktop", "type": "review" }
+  ],
+  "facts": [
+    { "fact": "Anal fissures affect men and women equally, mostly between the second and fourth decades of life, and can be diagnosed from the typical symptoms and a clinical examination.", "source": 1 },
+    { "fact": "If conservative measures do not give enough relief, treatment that relaxes the sphincter with medication is preferred; after 6 to 8 weeks of topical treatment, surgical options can be explored.", "source": 1 },
+    { "fact": "The British ACPGBI guideline (23 recommendations) covers diagnosis, basic and topical treatment in primary care, and injection and surgical treatment in secondary care, plus special situations such as pregnancy, breast-feeding, children and receptive anal intercourse.", "source": 0 },
+    { "fact": "For men whose chronic fissure persists after laxatives and topical therapy, lateral internal sphincterotomy should be considered; for women it can be considered with caution, with a minimal muscle incision.", "source": 0 },
+    { "fact": "A network meta-analysis of 69 randomized trials found that lateral sphincterotomy has the highest odds of healing at every follow-up point compared with injection therapy or medical treatment.", "source": 2 },
+    { "fact": "An injection that relaxes the sphincter muscle was as effective as topical medical treatment; sphincterotomy had the highest odds of incontinence to stool or gas.", "source": 2 },
+    { "fact": "A skin advancement flap showed similar effectiveness to lateral sphincterotomy and is a sphincter-preserving alternative, although more studies are needed.", "source": 2 },
+    { "fact": "Lateral internal sphincterotomy, done as an outpatient under local anaesthesia, provides rapid and permanent recovery in more than 95% of patients with a chronic fissure that does not respond to conservative measures.", "source": 5 },
+    { "fact": "The risk of incontinence is related to the extent of the sphincterotomy, so the cut should be limited to the length of the fissure; medical (non-surgical) sphincter relaxation should be the first option in patients at high risk of incontinence.", "source": 5 },
+    { "fact": "In 1102 patients operated with internal sphincterotomy, 97.7% healed in a mean of 5.6 weeks.", "source": 4 },
+    { "fact": "In the same series, questionnaires reported some loss of control of gas in 35.1%, soiling of underwear in 22.0% and accidental bowel movements in 5.3%, more often in patients over 40.", "source": 4 },
+    { "fact": "Manual anal stretching carries a higher risk of persistent fissure and of minor incontinence than sphincterotomy and should probably be abandoned in adults.", "source": 3 },
+    { "fact": "Open and closed partial lateral internal sphincterotomy appear equally effective; sphincterotomy fails less often than fissurectomy alone.", "source": 3 }
+  ]
+}

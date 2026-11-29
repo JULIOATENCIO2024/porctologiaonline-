@@ -7,7 +7,8 @@ import Logo from '../components/Logo.astro';
 import Icon from '../components/Icon.astro';
 import { site, waHref } from '../data/site';
 import type { Lang } from '../data/types';
-import { content, alternates, pageHref, conditionHref, prefix, HTML_LANG, OG_LOCALE, LANGS, lpTag, type Route } from '../lib/routes';
+import { content, alternates, pageHref, conditionHref, prefix, HTML_LANG, OG_LOCALE, LANGS, lpTag, guidesHref, type Route } from '../lib/routes';
+import { guidesOf } from '../lib/guides';
 
 interface Props {
   route: Route;
@@ -35,6 +36,7 @@ const nav = [
   { href: pageHref(lang, 'team'), label: ui.nav.team },
   { href: pageHref(lang, 'price'), label: ui.nav.price },
   { href: pageHref(lang, 'faq'), label: ui.nav.faq },
+  ...(guidesOf(lang).length ? [{ href: guidesHref(lang), label: { es: 'Guías', en: 'Guides', fr: 'Guides' }[lang] }] : []),
 ];
 const specialties = [
   ...conditions.map((c) => ({ href: conditionHref(lang, c.key), label: c.navLabel })),

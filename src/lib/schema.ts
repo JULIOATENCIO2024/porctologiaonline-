@@ -1,7 +1,7 @@
 // JSON-LD (BUILD §7): MedicalOrganization, Physician por médico (medicalSpecialty Proctology),
 // MedicalWebPage en cada enfermedad, FAQPage, Offer de USD 50 y BreadcrumbList.
 import { site, doctors, reviewer, filled, docName, type Doctor } from '../data/site';
-import type { Faq, Lang } from '../data/types';
+import type { Faq, Lang, Ref } from '../data/types';
 
 const ORG_ID = `${site.url}/#org`;
 const docId = (d: Doctor) => `${site.url}/#dr-${d.id}`;
@@ -41,6 +41,9 @@ export function buildSchema(o: {
   crumbs?: { name: string; url: string }[];
   physicians?: Doctor[];
   withOffer?: boolean;
+  reviewedBy?: Doctor; // revisor del artículo (por defecto, el revisor del sitio)
+  lastReviewed?: string;
+  article?: { headline: string; datePublished: string; dateModified: string; wordCount: number; citations: Ref[]; keywords: string };
 }) {
   const c = site.clinic;
   const graph: Record<string, unknown>[] = [
@@ -71,13 +74,32 @@ export function buildSchema(o: {
     publisher: { '@id': ORG_ID },
   };
   if (o.type === 'MedicalWebPage') {
-    page.lastReviewed = site.reviewedOn;
-    page.reviewedBy = physician(reviewer, o.lang);
+    page.lastReviewed = o.lastReviewed ?? site.reviewedOn;
+    page.reviewedBy = physician(o.reviewedBy ?? reviewer, o.lang);
     if (o.about) page.about = { '@type': 'MedicalCondition', name: o.about };
     page.audience = { '@type': 'Patient' };
   }
   if (o.withOffer) page.mainEntity = offer(o.lang, o.url);
   graph.push(page);
+  if (o.article)
+    graph.push({
+      '@type': ['Article', 'MedicalScholarlyArticle'],
+      '@id': `${o.url}#article`,
+      headline: o.article.headline,
+      description: o.description,
+      inLanguage: o.lang,
+      url: o.url,
+      mainEntityOfPage: { '@id': `${o.url}#page` },
+      datePublished: o.article.datePublished,
+      dateModified: o.article.dateModified,
+      wordCount: o.article.wordCount,
+      keywords: o.article.keywords,
+      author: { '@id': ORG_ID },
+      publisher: { '@id': ORG_ID },
+      reviewedBy: { '@id': docId(o.reviewedBy ?? reviewer) },
+      image: `${site.url}/og.jpg`,
+      citation: o.article.citations.map((c) => ({ '@type': 'CreativeWork', name: c.label, url: c.url })),
+    });
   if (o.faqs?.length)
     graph.push({
       '@type': 'FAQPage',

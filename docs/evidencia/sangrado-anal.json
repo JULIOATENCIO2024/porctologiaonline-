@@ -1,0 +1,27 @@
+{
+  "key": "sangrado-anal",
+  "query": "rectal bleeding outpatient evaluation colorectal cancer risk colonoscopy indications hematochezia guideline",
+  "sources": [
+    { "label": "Oakland K, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut, 2019.", "url": "https://consensus.app/papers/details/w:0e19341c-e0cd-48da-9289-81e5c48ad439/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Triantafyllou K, et al. Diagnosis and management of acute lower gastrointestinal bleeding: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. Endoscopy, 2021.", "url": "https://consensus.app/papers/details/w:36dc6091-2322-4bca-98bb-af9cbbf61ed0/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Rex DK, et al. Colorectal Cancer Screening: Recommendations for Physicians and Patients from the U.S. Multi-Society Task Force on Colorectal Cancer. The American Journal of Gastroenterology, 2017.", "url": "https://consensus.app/papers/details/w:1001ecdd-0420-4db6-b5b6-c83fcb9e5014/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Demb J, et al. Red Flag Signs and Symptoms for Patients With Early-Onset Colorectal Cancer: A Systematic Review and Meta-Analysis. JAMA Network Open, 2024.", "url": "https://consensus.app/papers/details/w:a195c467-3df1-4ff8-ac86-555328fb20ed/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Monahan KJ, et al. Faecal immunochemical testing (FIT) in patients with signs or symptoms of suspected colorectal cancer (CRC): a joint guideline from the ACPGBI and the BSG. Gut, 2022.", "url": "https://consensus.app/papers/details/w:cb8978cd-34c3-4dfd-b08c-016c5bd65cc4/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Gralnek IM, et al. The role of colonoscopy in evaluating hematochezia: a population-based study in a large consortium of endoscopy practices. Gastrointestinal Endoscopy, 2013.", "url": "https://consensus.app/papers/details/w:fe702057-96d8-4285-bda0-f5eb7d4b5c3b/?utm_source=claude_desktop", "type": "cohort" }
+  ],
+  "facts": [
+    { "fact": "In 76 186 colonoscopies done for bright red rectal bleeding, the most frequent findings were hemorrhoids (64.4%), diverticulosis (38.6%) and polyps (38.8%).", "source": 5 },
+    { "fact": "About 6% of patients presenting with lower gastrointestinal bleeding have an underlying bowel cancer, so endoscopy within 2 weeks is indicated in higher-risk cases.", "source": 0 },
+    { "fact": "In keeping with UK NICE guidance, people over 50 with unexplained rectal bleeding should have a colonoscopy within 2 weeks.", "source": 0 },
+    { "fact": "Benign anorectal conditions accounted for 16.7% of diagnoses in a national bleeding audit, so the anal canal and rectum should be examined in every patient who bleeds.", "source": 0 },
+    { "fact": "Patients with a minor, self-limiting bleed and no other reason for admission can be discharged for urgent outpatient investigation.", "source": 0 },
+    { "fact": "The initial assessment of rectal bleeding should include a history of illnesses and medications that promote bleeding, vital signs, a physical examination including a digital rectal examination, and blood tests.", "source": 1 },
+    { "fact": "Colonoscopy is recommended as the first test for stable patients with lower gastrointestinal bleeding because it can diagnose, take biopsies and treat in the same session.", "source": 1 },
+    { "fact": "Colorectal cancer is rising in people under 50, and young people with suspected colorectal bleeding should have a thorough diagnostic evaluation.", "source": 2 },
+    { "fact": "In a meta-analysis of 81 studies, 45% of people diagnosed with colorectal cancer before age 50 first presented with rectal bleeding, which was associated with at least a 5-fold higher risk of early-onset cancer.", "source": 3 },
+    { "fact": "Diagnostic delays of 4 to 6 months from first symptom to diagnosis of early-onset colorectal cancer were common.", "source": 3 },
+    { "fact": "Other red flags alongside bleeding include abdominal pain (40%), change in bowel habit (27%), anemia and unexplained weight loss.", "source": 3 },
+    { "fact": "A stool immunochemical test (FIT) helps prioritise which people with bowel symptoms need urgent investigation, with a much higher positive predictive value for cancer than symptoms alone.", "source": 4 },
+    { "fact": "People with a first-degree relative diagnosed with colorectal cancer or an advanced adenoma before 60 should have a colonoscopy every 5 years starting at 40, or 10 years before the relative's age at diagnosis.", "source": 2 }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": "hemorroides-externas",
+  "query": "external hemorrhoids diagnosis and management clinical practice guideline",
+  "sources": [
+    { "label": "Van Tol RR, et al. European Society of ColoProctology: guideline for haemorrhoidal disease. Colorectal Disease, 2020.", "url": "https://consensus.app/papers/details/w:808b1e3a-df54-4fdb-bad2-9267fec57373/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Davis BR, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids. Diseases of the Colon & Rectum, 2018.", "url": "https://consensus.app/papers/details/w:b670bb3c-8143-4f5c-ab10-1eff35d4327e/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Qureshi W, et al. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clinical Gastroenterology and Hepatology, 2026.", "url": "https://consensus.app/papers/details/w:b28cd472-d214-4166-abb5-7290659af154/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Wald AM, et al. ACG Clinical Guidelines: Management of Benign Anorectal Disorders. The American Journal of Gastroenterology, 2021.", "url": "https://consensus.app/papers/details/w:81a21f96-3f54-48bb-8563-8324d628e109/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Ortega Torrecilla N, et al. Acute anal pain. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:de31440d-db8e-464d-b434-b8b34d6f2800/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Gavriilidis P, et al. Evaluation of the current guidelines for the management of haemorrhoidal disease using the Appraisal of Guidelines Research and Evaluation II instrument. Annals of Translational Medicine, 2023.", "url": "https://consensus.app/papers/details/w:5e82b90d-b29a-47df-9142-e0d578f75da5/?utm_source=claude_desktop", "type": "systematic review" }
+  ],
+  "facts": [
+    { "fact": "Hemorrhoidal disease is one of the most common medical and surgical problems in the United States, with more than 2.2 million outpatient evaluations per year.", "source": 1 },
+    { "fact": "The diagnosis of hemorrhoids is almost always clinical: a disease-specific history and physical examination, looking at the degree and duration of symptoms and risk factors such as constipation.", "source": 1 },
+    { "fact": "The typical signs of internal hemorrhoids are painless bleeding with bowel movements and intermittent protrusion, which helps tell them apart from external hemorrhoids.", "source": 1 },
+    { "fact": "Hemorrhoids only cause significant pain when acutely thrombosed; sharp pain on defecation is most likely an anal fissure.", "source": 2 },
+    { "fact": "Anoscopy should be performed whenever possible in every new patient with suspected hemorrhoids before any treatment.", "source": 2 },
+    { "fact": "First-line therapy is more dietary fiber and avoiding straining or prolonged time on the toilet; sitz baths are often advised although scientific data are limited.", "source": 2 },
+    { "fact": "Over-the-counter and prescription topical creams can be considered for symptoms, but there is little data on their efficacy, and anti-inflammatory creams should not be used for more than 2 weeks at a time.", "source": 2 },
+    { "fact": "Large anal skin tags can be removed without a full hemorrhoidectomy when they are not associated with significant hemorrhoids.", "source": 2 },
+    { "fact": "Patients with grade 3 internal hemorrhoids that fail banding, or with associated external hemorrhoids, should be offered a surgical consultation.", "source": 2 },
+    { "fact": "A thrombosed external hemorrhoid is an acutely painful bluish lump; most cases improve within 1 to 2 weeks with conservative treatment.", "source": 4 },
+    { "fact": "Excision under local anaesthesia within 24 to 72 hours may be considered when the pain of a thrombosed external hemorrhoid is severe.", "source": 4 },
+    { "fact": "The ESCP guideline contains 34 recommendations covering diagnosis and classification, basic treatment, office procedures, surgery and special situations.", "source": 0 },
+    { "fact": "The ACG guideline gives official, GRADE-based recommendations for evaluating and managing hemorrhoids, anal fissures, defecation disorders and fecal incontinence in adults.", "source": 3 },
+    { "fact": "In an independent quality appraisal, the Italian SICCR, the ESCP and the ASCRS hemorrhoid guidelines scored highest (86% each), while the overall quality of other guidelines was poor.", "source": 5 }
+  ]
+}

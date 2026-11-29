@@ -1,0 +1,28 @@
+{
+  "key": "sintomas-hemorroides",
+  "query": "hemorrhoidal disease symptoms prevalence risk factors diagnosis review",
+  "sources": [
+    { "label": "Qureshi W, et al. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clinical Gastroenterology and Hepatology, 2026.", "url": "https://consensus.app/papers/details/w:b28cd472-d214-4166-abb5-7290659af154/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Davis BR, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids. Diseases of the Colon & Rectum, 2018.", "url": "https://consensus.app/papers/details/w:b670bb3c-8143-4f5c-ab10-1eff35d4327e/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Ashburn JH. Hemorrhoidal Disease: A Review. JAMA, 2025.", "url": "https://consensus.app/papers/details/w:15bf4251-d7dd-40c2-a75b-51d2e5ba20b3/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Sandler RS, et al. Rethinking What We Know About Hemorrhoids. Clinical Gastroenterology and Hepatology, 2018.", "url": "https://consensus.app/papers/details/w:83dea029-36e9-4c36-a379-242787ce3279/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Kibret AA, et al. Prevalence and associated factors of hemorrhoids among adult patients visiting the surgical outpatient department in the University of Gondar Comprehensive Specialized Hospital, Northwest Ethiopia. PLoS ONE, 2021.", "url": "https://consensus.app/papers/details/w:810f4dd6-e161-45ef-9acc-af0664fe8247/?utm_source=claude_desktop", "type": "cross-sectional" },
+    { "label": "Coțe A, et al. Barriers to Seeking Medical Care for Hemorrhoidal Symptoms: A Cross-Sectional Observational Study. Journal of Clinical Medicine, 2025.", "url": "https://consensus.app/papers/details/w:8c9a90ce-fec1-46e5-936d-3ed065df6ae9/?utm_source=claude_desktop", "type": "cross-sectional" }
+  ],
+  "facts": [
+    { "fact": "Hemorrhoidal disease affects approximately 10 million people in the United States and can impair quality of life through bleeding, pain, anal irritation and tissue prolapse.", "source": 2 },
+    { "fact": "In the United States, hemorrhoids are the third most common outpatient gastrointestinal diagnosis, with nearly 4 million office and emergency department visits each year.", "source": 3 },
+    { "fact": "Symptoms caused by hemorrhoids include bleeding, itching, discomfort and/or prolapse; the diagnosis and grading are made by taking a history and examining the patient.", "source": 0 },
+    { "fact": "Hemorrhoids only cause significant pain when they are acutely thrombosed; sharp pain on defecation is most likely an anal fissure.", "source": 0 },
+    { "fact": "Symptoms commonly blamed on hemorrhoids (bleeding, pain, itching, seepage, prolapse, mucus) were reported equally often by people with and without hemorrhoids, so a proper examination is needed to find the real cause.", "source": 3 },
+    { "fact": "Anoscopy should be performed, whenever possible, on every new patient with suspected hemorrhoids before treatment, to ensure an accurate diagnosis.", "source": 0 },
+    { "fact": "Internal hemorrhoids originate above the dentate line and cause bleeding and prolapse; external hemorrhoids arise below it and cause pain when engorged or thrombosed.", "source": 2 },
+    { "fact": "In a hospital outpatient study of 403 adults, 13.1% had hemorrhoids; constipation (about 4 times higher odds) and a body mass index of 25 or more (2.6 times higher odds) were associated with the disease.", "source": 4 },
+    { "fact": "Only 30.8% of people with hemorrhoidal symptoms in a survey had sought medical advice; embarrassment and fear of invasive examinations were the main barriers.", "source": 5 },
+    { "fact": "Dietary and lifestyle changes, including more fiber and avoiding straining or prolonged time on the toilet, are reasonable first-line therapies for symptomatic hemorrhoids.", "source": 0 },
+    { "fact": "Venotonic medication reduces bleeding, pain and swelling, but symptoms return in up to 80% of patients within 3 to 6 months after stopping it.", "source": 2 },
+    { "fact": "Hemorrhoids occur in up to two-thirds of women during pregnancy and are generally managed conservatively with fiber and treatment of constipation.", "source": 0 },
+    { "fact": "In patients with active Crohn's disease or ulcerative colitis, hemorrhoid treatment should be delayed until complete remission is achieved.", "source": 0 },
+    { "fact": "ASCRS publishes evidence-based clinical practice guidelines for the evaluation and management of hemorrhoids, intended for practitioners and patients.", "source": 1 }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "key": "cirugia-hemorroides",
+  "query": "hemorrhoidectomy postoperative pain recovery complications laser hemorrhoidoplasty comparison meta-analysis",
+  "sources": [
+    { "label": "Simillis C, et al. Systematic review and network meta-analysis comparing clinical outcomes and effectiveness of surgical treatments for haemorrhoids. British Journal of Surgery, 2015.", "url": "https://consensus.app/papers/details/w:a8c103de-0267-4d2d-974e-998ab4e5895e/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Pillai GM, et al. Comparison of Hemorrhoidal Treatments: A Meta-Analysis. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:6972eb1b-257c-4fab-9109-dc91a8335af1/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Abulfaraj MW, et al. Long-Term Recurrence After Transanal Hemorrhoidal Dearterialization Versus Excisional and Stapled Surgery for Hemorrhoidal Disease: A Systematic Review and Meta-Analysis of Studies with ≥24 Months of Follow-Up. Journal of Clinical Medicine, 2026.", "url": "https://consensus.app/papers/details/w:d11b8abe-f5c0-408a-95dd-b9f556ec04a7/?utm_source=claude_desktop", "type": "meta-analysis" },
+    { "label": "Nienhuijs SW, et al. Conventional versus LigaSure hemorrhoidectomy for patients with symptomatic Hemorrhoids. Cochrane Database of Systematic Reviews, 2009.", "url": "https://consensus.app/papers/details/w:df59d9d7-bbab-4274-b91c-f472982393a0/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Joshi GP, et al. Evidence-based management of pain after haemorrhoidectomy surgery. British Journal of Surgery, 2010.", "url": "https://consensus.app/papers/details/w:5a0fe9a1-46ec-4bd7-80bf-7835b7ac9c43/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "The LHP Recommendation Development Group, et al. Best clinical practice recommendations for the management of symptomatic hemorrhoids via laser hemorrhoidoplasty: the LHP recommendations. Techniques in Coloproctology, 2024.", "url": "https://consensus.app/papers/details/w:9c380cd0-63c6-4a94-a174-0948cfdd4803/?utm_source=claude_desktop", "type": "guideline" }
+  ],
+  "facts": [
+    { "fact": "A network meta-analysis of 98 randomized trials (7827 patients, 11 operations for grade III-IV hemorrhoids) found that classic open and closed hemorrhoidectomy cause more complications and slower recovery, but have the fewest recurrences.", "source": 0 },
+    { "fact": "Dearterialization (THD) and stapled procedures cause less pain and allow faster recovery, but have higher recurrence rates than excisional hemorrhoidectomy.", "source": 0 },
+    { "fact": "No significant difference was found between the surgical techniques in anal stenosis, incontinence or residual skin tags.", "source": 0 },
+    { "fact": "The advantages and disadvantages of each operation should be discussed with the patient before surgery so that an informed decision can be made.", "source": 0 },
+    { "fact": "Conventional excisional hemorrhoidectomy gives the lowest long-term recurrence but with significantly more pain and a later return to normal activities.", "source": 1 },
+    { "fact": "Laser hemorrhoidoplasty and radiofrequency ablation offer good postoperative comfort and minimal tissue injury, although recurrence remains higher than with excisional techniques.", "source": 1 },
+    { "fact": "Artery-ligation procedures have less pain and shorter recovery than excision, but re-intervention rates approach 20-30% in advanced disease.", "source": 1 },
+    { "fact": "At 2 or more years of follow-up (13 studies, 3283 patients), recurrence was 12.1% after dearterialization versus 6.5% after excisional hemorrhoidectomy; recurrences clustered in grade IV disease (21.5% versus 4.2% in grade III).", "source": 2 },
+    { "fact": "Dearterialization had fewer overall complications than excision (risk ratio 0.76) and fewer late complications.", "source": 2 },
+    { "fact": "Hemorrhoidectomy with a vessel-sealing device reduced pain on the first day after surgery and patients returned to work about 4.9 days earlier than with conventional diathermy, without more complications or incontinence (12 trials, 1142 patients).", "source": 3 },
+    { "fact": "The pain benefit of the vessel-sealing technique faded by day 14 after surgery.", "source": 3 },
+    { "fact": "Hemorrhoidectomy is associated with intense postoperative pain; local anaesthetic infiltration of the area plus a combination of pain relievers is recommended.", "source": 4 },
+    { "fact": "An international expert panel of 49 surgeons agreed on 21 recommendations to standardise laser hemorrhoidoplasty, from laser settings to postoperative care, 16 of them with strong consensus.", "source": 5 }
+  ]
+}

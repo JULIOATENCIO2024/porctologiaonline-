@@ -1,0 +1,26 @@
+{
+  "key": "hemorroides-fisura-fistula",
+  "query": "differential diagnosis hemorrhoids anal fissure anal fistula perianal symptoms clinical features primary care review",
+  "sources": [
+    { "label": "Ortega Torrecilla N, et al. Acute anal pain. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:de31440d-db8e-464d-b434-b8b34d6f2800/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Davis BR, et al. The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for the Management of Hemorrhoids. Diseases of the Colon & Rectum, 2018.", "url": "https://consensus.app/papers/details/w:b670bb3c-8143-4f5c-ab10-1eff35d4327e/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Gilani A, et al. Chronic anal fissure in adults. BMJ, 2022.", "url": "https://consensus.app/papers/details/w:521aff12-5f5a-4211-8291-83d7b4000117/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Walsh CJ, et al. Rectal bleeding in general practice: new guidance on commissioning. British Journal of General Practice, 2018.", "url": "https://consensus.app/papers/details/w:880328ce-5e71-4ade-8237-84ff41ba9132/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Goddard SL, et al. Self-reported anal symptoms and their association with anal pathology among gay and bisexual men: a cross-sectional observational analysis. Sexual Health, 2021.", "url": "https://consensus.app/papers/details/w:578aff6b-72c8-487d-bb1b-3a17b4f8fe84/?utm_source=claude_desktop", "type": "cross-sectional" },
+    { "label": "Abreu Marques I, et al. Non-Fistulizing Perianal Disease in Crohn's Disease: Clinical Significance, Pathogenesis, and Management Strategies. Journal of Clinical Medicine, 2025.", "url": "https://consensus.app/papers/details/w:d8ef12d9-f41e-4a6d-8556-335be993fd17/?utm_source=claude_desktop", "type": "review" }
+  ],
+  "facts": [
+    { "fact": "In most cases a focused history and careful inspection of the anal area are enough to tell the common causes of anal pain apart.", "source": 0 },
+    { "fact": "A sudden-onset lump suggests a thrombosed hemorrhoid or perianal haematoma; pain during or immediately after a bowel movement strongly suggests an anal fissure.", "source": 0 },
+    { "fact": "Constant, throbbing, progressively worsening pain with fever or feeling unwell suggests an abscess (anorectal sepsis), which needs prompt drainage rather than a trial of antibiotics.", "source": 0 },
+    { "fact": "An anal fissure typically causes severe sharp pain during and after bowel movements, often with bright red blood, and a linear tear is usually seen in the back midline.", "source": 0 },
+    { "fact": "Fissure pain can be extreme and debilitating, with significant pain continuing after the bowel movement.", "source": 2 },
+    { "fact": "The typical signs of internal hemorrhoids are painless bleeding with bowel movements and intermittent protrusion, rather than pain.", "source": 1 },
+    { "fact": "Many symptoms are wrongly attributed to hemorrhoids by both patients and doctors, so the real source must be confirmed on examination.", "source": 1 },
+    { "fact": "A fissure that is to the side, irregular, multiple, recurrent or non-healing should raise suspicion of Crohn's disease or cancer.", "source": 2 },
+    { "fact": "Rectal bleeding has a 1-year prevalence of about 10% in UK adults; in most primary care patients the cause is benign, most often hemorrhoids and/or a fissure, but it can also signal colorectal cancer or colitis.", "source": 3 },
+    { "fact": "Anal disease is often silent: among men examined with high-resolution anoscopy, 61.9% of those with a fissure and 62.0% of those with hemorrhoids reported no symptoms in the previous week.", "source": 4 },
+    { "fact": "About 45% of people with Crohn's disease develop non-fistulizing perianal problems such as fissures, ulcers, strictures and skin tags.", "source": 5 },
+    { "fact": "Functional pain syndromes (levator ani syndrome, proctalgia fugax) are only diagnosed after fissure, thrombosis and infection have been ruled out.", "source": 0 }
+  ]
+}

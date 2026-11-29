@@ -1,0 +1,26 @@
+{
+  "key": "hemorroides-trombosadas",
+  "query": "thrombosed external hemorrhoid management excision versus conservative",
+  "sources": [
+    { "label": "Ortega Torrecilla N, et al. Acute anal pain. British Journal of Surgery, 2026.", "url": "https://consensus.app/papers/details/w:de31440d-db8e-464d-b434-b8b34d6f2800/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Qureshi W, et al. AGA Clinical Practice Update on Diagnosis and Treatment of Hemorrhoids: Expert Review. Clinical Gastroenterology and Hepatology, 2026.", "url": "https://consensus.app/papers/details/w:b28cd472-d214-4166-abb5-7290659af154/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Ashburn JH. Hemorrhoidal Disease: A Review. JAMA, 2025.", "url": "https://consensus.app/papers/details/w:15bf4251-d7dd-40c2-a75b-51d2e5ba20b3/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Brillantino A, et al. The Italian Unitary Society of Colon-Proctology (SIUCP) guidelines for the management of acute and chronic hemorrhoidal disease. Annals of Coloproctology, 2024.", "url": "https://consensus.app/papers/details/w:f0ea98c9-3cdc-40b4-bf37-4bd26d404219/?utm_source=claude_desktop", "type": "guideline" }
+  ],
+  "facts": [
+    { "fact": "A thrombosed external hemorrhoid typically presents as an acutely painful, bluish lump at the anal margin covered by intact skin.", "source": 0 },
+    { "fact": "The onset of pain is sudden; the pain can be constant and severe enough to make sitting or walking difficult.", "source": 0 },
+    { "fact": "Hemorrhoids only cause significant pain when they are acutely thrombosed; sharp pain during bowel movements points more to an anal fissure.", "source": 1 },
+    { "fact": "In most patients symptoms improve over 1 to 2 weeks with conservative care: pain relief, ice packs, stool softeners and warm sitz baths.", "source": 0 },
+    { "fact": "Excision of the clot under local anaesthesia within the first 24 to 72 hours may be considered for severe pain, giving faster relief at the cost of a small wound; evidence on the best timing remains limited.", "source": 0 },
+    { "fact": "Outpatient clot evacuation within 72 hours of onset is associated with less pain and a lower risk of the thrombosis coming back.", "source": 2 },
+    { "fact": "Patients seen more than 72 hours after the thrombosis started should receive medical treatment such as stool softeners and oral and topical pain relief.", "source": 2 },
+    { "fact": "The AGA expert review states that acute thrombosed hemorrhoids are often extremely painful and are best treated surgically with incision and drainage.", "source": 1 },
+    { "fact": "External hemorrhoidal disease rarely requires surgery unless it is acutely thrombosed.", "source": 2 },
+    { "fact": "In the acute phase, sitz baths may be reasonable to help relax the sphincter muscle and reduce inflammation and congestion.", "source": 3 },
+    { "fact": "For thrombosed or strangulated hemorrhoids, the Italian guideline gives a weak recommendation for a prescription topical treatment that relaxes the sphincter combined with a local anaesthetic.", "source": 3 },
+    { "fact": "Strangulated prolapsed internal hemorrhoids that cannot be reduced require hospital admission and urgent surgery if there are signs of ischaemia or necrosis.", "source": 0 },
+    { "fact": "Red flag: constant throbbing pain with fever suggests an abscess, and pain out of proportion to the findings must trigger urgent exclusion of a necrotizing infection.", "source": 0 },
+    { "fact": "Up to 50% of the European population will experience anorectal symptoms at some point, and anorectal disorders account for about 15-20% of emergency referrals to general surgery.", "source": 0 }
+  ]
+}

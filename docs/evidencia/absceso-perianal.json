@@ -1,0 +1,27 @@
+{
+  "key": "absceso-perianal",
+  "query": "perianal abscess incision and drainage antibiotics packing fistula formation recurrence guideline",
+  "sources": [
+    { "label": "Ommer A, et al. German S3 guideline: anal abscess. International Journal of Colorectal Disease, 2012.", "url": "https://consensus.app/papers/details/w:1e4e0b9f-787f-402f-8a3b-55e24306f16b/?utm_source=claude_desktop", "type": "guideline" },
+    { "label": "Newton K, et al. Postoperative Packing of Perianal Abscess Cavities (PPAC2): randomized clinical trial. British Journal of Surgery, 2022.", "url": "https://consensus.app/papers/details/w:9433279d-1555-4070-8cb8-c3a316ee2e59/?utm_source=claude_desktop", "type": "RCT" },
+    { "label": "Sahnan K, et al. Natural history of anorectal sepsis. British Journal of Surgery, 2017.", "url": "https://consensus.app/papers/details/w:7e395edf-60ea-4d94-8402-97d2040b1a57/?utm_source=claude_desktop", "type": "cohort" },
+    { "label": "Smith SR, et al. Internal dressings for healing perianal abscess cavities. Cochrane Database of Systematic Reviews, 2016.", "url": "https://consensus.app/papers/details/w:fd259c01-a2ee-4f7c-9204-c30f2787f943/?utm_source=claude_desktop", "type": "systematic review" },
+    { "label": "Sahnan K, et al. Perianal abscess. BMJ, 2017.", "url": "https://consensus.app/papers/details/w:4d747371-434d-40fe-9a30-f47f110c746c/?utm_source=claude_desktop", "type": "review" },
+    { "label": "Ghahramani L, et al. Antibiotic therapy for prevention of fistula in-ano after incision and drainage of simple perianal abscess: A randomized single blind clinical trial. Surgery, 2017.", "url": "https://consensus.app/papers/details/w:3430770f-b793-44f4-89a4-e06d6e4c7f98/?utm_source=claude_desktop", "type": "RCT" }
+  ],
+  "facts": [
+    { "fact": "A perianal abscess usually presents as a red, painful swelling near the anus; patients are often embarrassed or reluctant to seek treatment.", "source": 4 },
+    { "fact": "In a national database of 158 713 patients in England, the incidence of anorectal abscess was 20.2 per 100 000 people per year.", "source": 2 },
+    { "fact": "The abscess usually starts in an infected anal gland in the space between the sphincters; it is classified as subanodermal, intersphincteric, ischioanal or supralevator.", "source": 0 },
+    { "fact": "History and clinical examination are usually enough to decide on surgery; ultrasound or MRI should be considered for recurrent or deep (supralevator) abscesses.", "source": 0 },
+    { "fact": "An acute anal abscess is generally an indication for emergency surgical drainage; the goal is thorough drainage while preserving the sphincter muscles.", "source": 0 },
+    { "fact": "Antibiotic treatment alone is not the treatment for an anal abscess and is only necessary in exceptional cases.", "source": 0 },
+    { "fact": "After drainage, the wound should be rinsed regularly with tap water; local antiseptics carry a risk of damaging tissue.", "source": 0 },
+    { "fact": "In the PPAC2 trial (433 patients), not packing the abscess cavity after drainage was less painful (pain score 28.2 versus 38.2) without more fistulas (11% versus 15%) or recurrences.", "source": 1 },
+    { "fact": "A Cochrane review found no clear evidence that packing the cavity changes healing time, fistula formation or abscess recurrence.", "source": 3 },
+    { "fact": "After a first abscess, 15.5% of patients without bowel disease later developed a fistula, versus 41.6% of those with inflammatory bowel disease; 67.5% of fistulas appeared within the first year.", "source": 2 },
+    { "fact": "Crohn's disease (hazard ratio 3.51), female sex, age 41 to 60 and deeper abscess locations independently predicted fistula formation; 2.9% of patients with a new abscess were later diagnosed with Crohn's disease.", "source": 2 },
+    { "fact": "In one randomized trial of 307 patients, a 7-day course of oral antibiotics after drainage of a simple abscess lowered the rate of later fistula; smoking and male sex increased it.", "source": 5 },
+    { "fact": "Primary fistulotomy at the time of drainage should only be done for superficial fistulas by experienced surgeons; high or unclear fistulas should be repaired in a second procedure.", "source": 0 }
+  ]
+}

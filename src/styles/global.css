@@ -37,6 +37,12 @@
   .prose-po ul { @apply mb-4 list-disc space-y-1 pl-6; }
   .prose-po h2 { @apply mt-10 mb-3 text-2xl sm:text-3xl; }
   .prose-po h3 { @apply mt-6 mb-2 text-xl; }
+  .prose-po ol { @apply mb-4 list-decimal space-y-1 pl-6; }
+  .prose-po strong { @apply font-semibold text-ink; }
+  .prose-po blockquote { @apply my-6 rounded-2xl border-l-4 border-brand bg-brand-soft px-5 py-4; }
+  .prose-po table { @apply my-6 block w-full overflow-x-auto border-collapse text-[15px] sm:table; }
+  .prose-po th { @apply border border-brand-line bg-brand-soft px-3 py-2 text-left font-semibold; }
+  .prose-po td { @apply border border-brand-line px-3 py-2 align-top; }
   .card { @apply rounded-2xl border border-brand-line bg-white p-5 sm:p-6; }
   .eyebrow { @apply text-sm font-semibold uppercase tracking-wide text-brand; }
 }

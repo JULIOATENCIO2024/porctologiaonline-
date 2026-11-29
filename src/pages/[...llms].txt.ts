@@ -1,5 +1,6 @@
 // llms.txt en los 3 idiomas (BUILD §7): /llms.txt (ES), /en/llms.txt, /fr/llms.txt.
-import { content, href, pageHref, LANGS } from '../lib/routes';
+import { content, href, pageHref, guideHref, LANGS } from '../lib/routes';
+import { guidesOf } from '../lib/guides';
 import { site, doctorById, attending, docName, filled } from '../data/site';
 import type { Lang } from '../data/types';
 
@@ -29,6 +30,7 @@ export const GET = ({ props }: { props: { lang: Lang } }) => {
     '## ' + site.name,
     ...C.pages.filter((p) => !p.slug.startsWith('legal')).map((p) => `- [${p.h1}](${abs(href(lang, p.slug))}): ${p.description}`),
     '',
+    ...(guidesOf(lang).length ? ['## ' + ({ es: 'Guías', en: 'Guides', fr: 'Guides' } as const)[lang], ...guidesOf(lang).map((g) => `- [${g.h1}](${abs(guideHref(lang, g.key))}): ${g.summary}`), ''] : []),
     '## ' + C.ui.whoTitle,
     ...docs,
     '',
