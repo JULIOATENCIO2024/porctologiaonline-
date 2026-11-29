@@ -52,6 +52,8 @@ export const ui: Ui = {
     refund: `If your video visit does not take place, you get a full refund.`,
     cta: `Book a video visit`,
     payCta: `Pay USD 50`,
+    paidCta: `Already paid? Send your receipt on WhatsApp`,
+    paidMsg: `Hello, I just paid for my online proctology consultation. Here is my receipt.`,
   },
   whoTitle: `Your doctor`,
   onlineCanTitle: `What a video visit can do`,

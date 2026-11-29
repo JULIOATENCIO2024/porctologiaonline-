@@ -51,6 +51,8 @@ export const ui: Ui = {
     refund: 'Si la teleconsulta no se realiza por causas del equipo médico, te devolvemos el pago completo o reprogramamos, como prefieras.',
     cta: 'Agendar por WhatsApp',
     payCta: 'Pagar USD 50',
+    paidCta: 'Ya pagué: enviar comprobante por WhatsApp',
+    paidMsg: 'Hola, acabo de pagar mi teleconsulta de proctología. Adjunto el comprobante.',
   },
   whoTitle: 'Quién te atiende',
   onlineCanTitle: 'Qué se puede resolver por videollamada',

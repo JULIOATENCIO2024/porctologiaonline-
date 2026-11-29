@@ -80,7 +80,7 @@ const year = 2026;
   </header>
 ) : (
   <header class="sticky top-0 z-40 border-b border-brand-line bg-white/95 backdrop-blur">
-    <div class="wrap flex items-center gap-4 py-3">
+    <div class="wrap flex items-center gap-2 py-3 sm:gap-4">
       <Logo lang={lang} />
       <nav class="ml-auto hidden items-center gap-5 whitespace-nowrap text-[15px] font-semibold xl:flex" aria-label="Menu">
         <a class="text-ink no-underline hover:text-brand" href={nav[0].href} {...here(nav[0].href)}>{nav[0].label}</a>
@@ -94,7 +94,7 @@ const year = 2026;
       </nav>
       <div class="ml-auto flex items-center gap-1 text-sm font-semibold xl:ml-0" aria-label="Language">
         {LANGS.map((l) => (
-          <a href={alts[l] ?? prefix(l)} hreflang={l} lang={l} class={`rounded px-1.5 py-0.5 no-underline ${l === lang ? 'bg-brand text-white' : 'text-ink hover:bg-brand-soft'}`} {...(l === lang ? { 'aria-current': 'true' } : {})}>{LABEL[l]}</a>
+          <a href={alts[l] ?? prefix(l)} hreflang={l} lang={l} class={`rounded px-1 py-0.5 no-underline sm:px-1.5 ${l === lang ? 'bg-brand text-white' : 'text-ink hover:bg-brand-soft'}`} {...(l === lang ? { 'aria-current': 'true' } : {})}>{LABEL[l]}</a>
         ))}
       </div>
       <a href={wa} {...(waExternal ? { target: '_blank', rel: 'noopener' } : {})} class="btn hidden whitespace-nowrap !px-5 !py-2.5 text-[15px] xl:inline-flex">{ui.nav.book}</a>

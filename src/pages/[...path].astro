@@ -25,6 +25,7 @@ const url = new URL(route.path, site.url).href;
 const LABEL = { es: 'ES', en: 'EN', fr: 'FR' }[lang];
 const wa = waHref(`${ui.waMsg} (${LABEL} · ${lpTag(route)})`);
 const pay = payHref();
+const paid = pay.startsWith('http') ? waHref(ui.priceBox.paidMsg) : '';
 const ext = (h: string) => (h.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 const home = { name: ui.breadcrumbHome, url: new URL(prefix(lang), site.url).href };
 const fmtDate = (iso: string) => {
@@ -208,6 +209,7 @@ const isLegal = page && ['terms', 'privacy', 'consent'].includes(page.key);
           <a href={wa} {...ext(wa)} class="btn text-lg"><Icon name="whatsapp" size={22} />{ui.whatsappCta}</a>
           <a href={pay} {...ext(pay)} class="btn-out text-lg"><Icon name="card" size={22} />{ui.priceBox.payCta}</a>
         </div>
+        {paid && <p class="-mt-2 mb-5"><a href={paid} target="_blank" rel="noopener" class="font-semibold text-brand underline">{ui.priceBox.paidCta}</a></p>}
         <ul class="space-y-1.5">{lp.google.bullets.map((b) => <li class="flex gap-2"><span class="mt-1 text-brand"><Icon name="check" size={18} /></span><span set:html={b} /></li>)}</ul>
       </div>
       <div class="card text-center">

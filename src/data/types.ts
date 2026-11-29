@@ -103,7 +103,7 @@ export type Ui = {
   trust: string[]; // 3 partes del bloque de confianza
   steps: { title: string; text: string }[]; // 4 pasos: escribes → pagas → videollamada → informe
   stepsTitle: string;
-  priceBox: { title: string; amount: string; per: string; includes: string[]; refund: string; cta: string; payCta: string };
+  priceBox: { title: string; amount: string; per: string; includes: string[]; refund: string; cta: string; payCta: string; paidCta: string; paidMsg: string };
   whoTitle: string; // «Quién te atiende»
   onlineCanTitle: string;
   onlineCannotTitle: string;

@@ -50,6 +50,8 @@ export const ui: Ui = {
     refund: 'Si la téléconsultation n’a pas lieu, vous êtes remboursé.',
     cta: 'Prendre rendez-vous',
     payCta: 'Payer la consultation',
+    paidCta: 'Déjà payé ? Envoyez votre reçu sur WhatsApp',
+    paidMsg: 'Bonjour, je viens de payer ma téléconsultation de proctologie. Voici mon reçu.',
   },
   whoTitle: 'Qui vous reçoit',
   onlineCanTitle: 'Ce que la visioconsultation permet',
@@ -78,7 +80,7 @@ export const ui: Ui = {
   breadcrumbHome: 'Accueil',
   waMsg: 'Bonjour, je souhaite prendre rendez-vous pour une téléconsultation',
   cookie: {
-    text: 'Nous utilisons des cookies de mesure publicitaire (Meta, TikTok). Ils ne se chargent qu’avec votre accord, conformément au RGPD et à la Loi 25 du Québec. Vous pouvez refuser sans que cela change votre accès au site.',
+    text: 'Nous utilisons des cookies de mesure d’audience et publicitaire (Google, Meta, TikTok, PostHog). Ils ne se chargent qu’avec votre accord, conformément au RGPD et à la Loi 25 du Québec. Vous pouvez refuser sans que cela change votre accès au site.',
     accept: 'Accepter',
     reject: 'Refuser',
     more: 'En savoir plus',

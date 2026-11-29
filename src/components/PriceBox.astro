@@ -1,11 +1,12 @@
 ---
 // Precio único USD 50: pago con link antes de la cita, informe escrito, reembolso si no se realiza.
 import Icon from './Icon.astro';
-import { payHref } from '../data/site';
+import { payHref, waHref } from '../data/site';
 import type { Ui } from '../data/types';
 interface Props { ui: Ui; wa: string }
 const { ui, wa } = Astro.props;
 const pay = payHref();
+const paid = pay.startsWith('http') ? waHref(ui.priceBox.paidMsg) : '';
 const ext = (h: string) => (h.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {});
 ---
 <section class="py-10" aria-labelledby="precio">
@@ -24,6 +25,7 @@ const ext = (h: string) => (h.startsWith('http') ? { target: '_blank', rel: 'noo
         <a href={wa} {...ext(wa)} class="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-brand no-underline hover:bg-brand-soft"><Icon name="whatsapp" />{ui.priceBox.cta}</a>
         <a href={pay} {...ext(pay)} class="inline-flex items-center gap-2 rounded-full border-2 border-white px-6 py-3 font-semibold text-white no-underline hover:bg-white/10"><Icon name="card" />{ui.priceBox.payCta}</a>
       </div>
+      {paid && <a href={paid} target="_blank" rel="noopener" class="mt-3 inline-block text-sm font-semibold text-white underline">{ui.priceBox.paidCta}</a>}
     </div>
   </div>
 </section>

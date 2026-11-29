@@ -11,7 +11,7 @@ export const site = {
   // TODO(BUILD §0.1): WhatsApp internacional de agenda, formato 51XXXXXXXXX.
   WHATSAPP_INTL: '51953192052', // mismo WhatsApp de la Clínica Proctológica (Kommo), confirmado por Julio el 29-nov-2026
   // TODO(BUILD §0.2): link de pago de USD 50 (Mercado Pago, PayPal, Stripe o SaludPay).
-  PAY_LINK_USD50: '',
+  PAY_LINK_USD50: 'https://www.paypal.com/ncp/payment/MBZYXB4TEXN8Y', // PayPal USD 50 fijo, verificado el 29-nov-2026
   // TODO(BUILD §0.3–0.5): píxeles y Google nuevos de esta web.
   META_PIXEL_ID: '1486064163617586', // mismo píxel de la Clínica Proctológica (decisión de Julio, 29-nov-2026)
   TIKTOK_PIXEL_ID: 'DBUV143C77UB463C7T80', // mismo píxel de la Clínica Proctológica
