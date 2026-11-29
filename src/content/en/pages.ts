@@ -55,7 +55,7 @@ export const ui: Ui = {
     paidCta: `Already paid? Send your receipt on WhatsApp`,
     paidMsg: `Hello, I just paid for my online proctology consultation. Here is my receipt.`,
   },
-  whoTitle: `Your doctor`,
+  whoTitle: `Our specialists`,
   onlineCanTitle: `What a video visit can do`,
   onlineCannotTitle: `What needs an in-person exam`,
   signsTitle: `When to see a specialist`,

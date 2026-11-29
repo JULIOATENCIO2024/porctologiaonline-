@@ -1,6 +1,6 @@
 // Contenu FR (Afrique francophone, Haïti, Québec en deuxième avis). Vouvoiement, français neutre.
 // Règles BUILD §8 : aucune promesse de résultat ni de diagnostic sans examen, aucune ordonnance en ligne,
-// aucun nom de médicament. Dre Andrea : nom de famille, CMP et RNE non confirmés (le gabarit affiche site.ts).
+// aucun nom de médicament. Dre Andrea Estefania Arbañil Garcia : CMP 80317, RNE 48307 (site.ts).
 import type { Ui, Page, Landing } from '../../data/types';
 
 export const ui: Ui = {
@@ -53,7 +53,7 @@ export const ui: Ui = {
     paidCta: 'Déjà payé ? Envoyez votre reçu sur WhatsApp',
     paidMsg: 'Bonjour, je viens de payer ma téléconsultation de proctologie. Voici mon reçu.',
   },
-  whoTitle: 'Qui vous reçoit',
+  whoTitle: 'Notre équipe de proctologie',
   onlineCanTitle: 'Ce que la visioconsultation permet',
   onlineCannotTitle: 'Ce qu’elle ne permet pas',
   signsTitle: 'Quand consulter',
@@ -237,12 +237,12 @@ export const pages: Page[] = [
   {
     key: 'team',
     slug: 'dre-andrea',
-    title: 'Dre Andrea, proctologue qui consulte en français',
+    title: 'Dre Andrea Arbañil, proctologue qui consulte en français',
     description:
-      'La Dre Andrea, proctologue de l’équipe de la Clínica Proctológica de Lima, assure les téléconsultations en français. Voici comment elle vous reçoit en vidéo.',
-    h1: 'Dre Andrea, proctologue de la Clínica Proctológica de Lima',
+      'La Dre Andrea Arbañil, proctologue de l’équipe de la Clínica Proctológica de Lima, assure les téléconsultations en français. Voici comment elle vous reçoit en vidéo.',
+    h1: 'Dre Andrea Estefania Arbañil Garcia, proctologue de la Clínica Proctológica de Lima',
     lead:
-      'La Dre Andrea fait partie de l’équipe de proctologie de la Clínica Proctológica de Lima. C’est elle qui reçoit en français les patients de Proctología Online.',
+      'La Dre Andrea Arbañil (CMP 80317, RNE 48307) fait partie de l’équipe de proctologie de la Clínica Proctológica de Lima. C’est elle qui reçoit en français les patients de Proctología Online.',
     sections: [
       {
         h2: 'Son rôle',

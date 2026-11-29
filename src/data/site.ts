@@ -52,7 +52,7 @@ export type Doctor = {
 };
 
 // Equipo (BUILD §0.6 y tabla de idiomas). CMP/RNE tomados de las webs hermanas de la red
-// (fisuraanallima.com, src/data/site.ts). Dra. Andrea: solo el nombre de pila está en el BUILD.
+// (fisuraanallima.com, src/data/site.ts) y de clinicaproctologicalima.com.
 export const doctors: Doctor[] = [
   { id: 'milagros-quinto', name: 'Dra. Milagros Quinto', cmp: '53588', rne: '30074', photo: '/equipo/milagros-quinto.webp', langs: ['es', 'en'], url: 'https://dramilagrosquinto.com/' },
   { id: 'diana-quevedo', name: 'Dra. Diana Violeta Quevedo Reyes', cmp: '084440', rne: '047805', photo: '/equipo/diana-quevedo.webp', langs: ['es'] },
@@ -60,8 +60,8 @@ export const doctors: Doctor[] = [
   { id: 'hristo-roman', name: 'Dr. Hristo Román Vargas', cmp: '84489', rne: '52457', photo: '/equipo/hristo-roman.webp', langs: ['es'] },
   // Sin RNE publicado: figura como médica del equipo (igual que en las webs hermanas). TODO confirmar RNE.
   { id: 'xiomara-lazo', name: 'Dra. Jhossebely Xiomara Lazo Lock', cmp: '089957', rne: '', photo: '/equipo/xiomara-lazo.webp', langs: ['es'] },
-  // TODO(BUILD §0.6): apellidos, CMP, RNE y foto de la Dra. Andrea.
-  { id: 'andrea', name: 'Dra. Andrea', cmp: '', rne: '', photo: '', langs: ['es', 'fr'] },
+  // Datos y foto tomados de clinicaproctologicalima.com (29-nov-2026).
+  { id: 'andrea', name: 'Dra. Andrea Estefania Arbañil Garcia', cmp: '80317', rne: '48307', photo: '/equipo/andrea-arbanil.webp', langs: ['es', 'fr'] },
 ];
 
 export const doctorById = (id: string) => doctors.find((d) => d.id === id)!;

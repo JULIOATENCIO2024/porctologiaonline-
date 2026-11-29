@@ -1,14 +1,28 @@
 ---
 // Fichas de los médicos con CMP/RNE visibles (BUILD §8.5). Datos vacíos = TODO del cliente: no se muestran.
-import { doctorById, attending, docName, filled, type Doctor } from '../data/site';
+// Se muestra todo el equipo de la clínica: primero quien atiende en el idioma de la página, y en cada ficha
+// los idiomas en que atiende ese médico.
+import { doctors, doctorById, attending, docName, filled, type Doctor } from '../data/site';
 import type { Lang } from '../data/types';
 interface Props { lang: Lang; title: string; ids?: string[]; compact?: boolean }
-const { lang, title, ids = attending[lang], compact = false } = Astro.props;
-const docs = ids.map(doctorById);
+const { lang, title, ids, compact = false } = Astro.props;
+const order = ids ?? [...attending[lang], ...doctors.map((d) => d.id).filter((id) => !attending[lang].includes(id))];
+const docs = order.map(doctorById);
 const role = (d: Doctor) => {
   const fem = d.name.startsWith('Dra.');
   if (!filled(d.rne) && filled(d.cmp)) return { es: 'Médica del equipo de proctología', en: 'Physician, proctology team', fr: 'Médecin de l’équipe de proctologie' }[lang];
   return { es: fem ? 'Proctóloga' : 'Proctólogo', en: 'Proctologist (colorectal specialist)', fr: 'Proctologue' }[lang];
+};
+const langName: Record<Lang, Record<Lang, string>> = {
+  es: { es: 'español', en: 'inglés', fr: 'francés' },
+  en: { es: 'Spanish', en: 'English', fr: 'French' },
+  fr: { es: 'espagnol', en: 'anglais', fr: 'français' },
+};
+const speaks = { es: 'Atiende en', en: 'Sees patients in', fr: 'Consulte en' }[lang];
+const and = { es: 'y', en: 'and', fr: 'et' }[lang];
+const langsOf = (d: Doctor) => {
+  const names = d.langs.map((l) => langName[lang][l]);
+  return names.length > 1 ? `${names.slice(0, -1).join(', ')} ${and} ${names[names.length - 1]}` : names[0];
 };
 const verify = { es: 'Verifica la colegiatura en', en: 'Verify the license at', fr: 'Vérifiez l’inscription sur' }[lang];
 ---
@@ -26,6 +40,7 @@ const verify = { es: 'Verifica la colegiatura en', en: 'Verify the license at', 
           {(filled(d.cmp) || filled(d.rne)) && (
             <p class="mt-1 text-sm font-semibold text-brand-dark">{filled(d.cmp) && `CMP ${d.cmp}`}{filled(d.rne) && ` · RNE ${d.rne}`}</p>
           )}
+          <p class="mt-1 text-sm text-muted">{speaks} {langsOf(d)}</p>
         </div>
       </li>
     ))}
