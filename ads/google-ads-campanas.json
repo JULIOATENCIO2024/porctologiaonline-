@@ -1,0 +1,563 @@
+{
+ "_nota": "Campañas de búsqueda de Proctología Online (cuenta 469-958-6209 del MCC Proctología). Se crean EN PAUSA. Presupuesto USD 10/día por idioma. Reglas del BUILD §8: sin 'rápido', 'inmediato', 'sin dolor', 'cura', '100 %', 'gratis' ni recetas en línea.",
+ "campaigns": [
+  {
+   "name": "PO | ES | Búsqueda | Mercados hispanos",
+   "language": "es",
+   "budget_usd_day": 10,
+   "bidding": {
+    "strategy": "MAXIMIZE_CLICKS",
+    "cpc_ceiling_usd": 0.8
+   },
+   "locations": [
+    "MX",
+    "CO",
+    "EC",
+    "BO",
+    "CL",
+    "GT",
+    "SV",
+    "HN",
+    "NI",
+    "CR",
+    "PA",
+    "PE",
+    "US",
+    "ES"
+   ],
+   "exclude": [
+    "Lima Province, Peru (9189140) = Lima Metropolitana"
+   ],
+   "negatives": [
+    "gratis",
+    "casero",
+    "caseros",
+    "remedios caseros",
+    "remedio casero",
+    "pomada",
+    "crema",
+    "imagenes",
+    "imágenes",
+    "fotos",
+    "wikipedia",
+    "curso",
+    "pdf",
+    "trabajo",
+    "empleo",
+    "sueldo",
+    "veterinario",
+    "perro"
+   ],
+   "headlines_common": [
+    "Proctólogo por Videollamada",
+    "Teleconsulta USD 50",
+    "Proctólogos Colegiados",
+    "Consulta Privada y Discreta",
+    "Informe Escrito con tu Plan",
+    "Agenda por WhatsApp",
+    "30 Minutos con un Especialista",
+    "Clínica Proctológica de Lima",
+    "Desde tu Casa, en Español",
+    "Paga con PayPal o Tarjeta",
+    "Revisamos tus Exámenes",
+    "Atención desde Lima, Perú"
+   ],
+   "descriptions": [
+    "Videollamada privada de 30 min con un proctólogo colegiado. Informe escrito al terminar.",
+    "Revisamos tus síntomas y exámenes, te orientamos y armamos un plan. Agenda por WhatsApp.",
+    "Atendemos desde Lima, Perú. Si necesitas examen o cirugía, te decimos dónde y cómo.",
+    "Teleconsulta USD 50. Paga con PayPal o tarjeta y recibe el enlace de tu videollamada."
+   ],
+   "ad_groups": [
+    {
+     "name": "Proctólogo",
+     "url": "https://proctologiaonline.com/lp/g/proctologo/",
+     "path": [
+      "proctologo",
+      "online"
+     ],
+     "headlines": [
+      "Proctólogo en Línea",
+      "Consulta con un Proctólogo",
+      "Coloproctólogo por Video"
+     ],
+     "keywords": [
+      "proctólogo",
+      "proctologo",
+      "coloproctólogo",
+      "coloproctologo",
+      "consulta con proctólogo",
+      "proctólogo online",
+      "especialista en proctología"
+     ]
+    },
+    {
+     "name": "Hemorroides",
+     "url": "https://proctologiaonline.com/lp/g/hemorroides/",
+     "path": [
+      "hemorroides",
+      "consulta"
+     ],
+     "headlines": [
+      "Hemorroides: Consulta Online",
+      "Especialista en Hemorroides",
+      "Tratamiento de Hemorroides"
+     ],
+     "keywords": [
+      "hemorroides tratamiento",
+      "tratamiento para hemorroides",
+      "tratamiento de hemorroides",
+      "hemorroides externas",
+      "hemorroides internas",
+      "especialista en hemorroides",
+      "médico para hemorroides"
+     ]
+    },
+    {
+     "name": "Fisura anal",
+     "url": "https://proctologiaonline.com/lp/g/fisura/",
+     "path": [
+      "fisura-anal",
+      "consulta"
+     ],
+     "headlines": [
+      "Fisura Anal: Consulta Online",
+      "Especialista en Fisura Anal",
+      "Tratamiento de Fisura Anal"
+     ],
+     "keywords": [
+      "fisura anal",
+      "fisura anal tratamiento",
+      "tratamiento fisura anal",
+      "tratamiento para fisura anal",
+      "fisura anal crónica",
+      "especialista en fisura anal"
+     ]
+    },
+    {
+     "name": "Fístula anal",
+     "url": "https://proctologiaonline.com/lp/g/fistula/",
+     "path": [
+      "fistula-anal",
+      "consulta"
+     ],
+     "headlines": [
+      "Fístula Anal: Consulta Online",
+      "Especialista en Fístula Anal",
+      "Tratamiento de Fístula Anal"
+     ],
+     "keywords": [
+      "fístula anal",
+      "fistula anal",
+      "fístula perianal",
+      "fistula perianal",
+      "tratamiento fístula anal",
+      "cirugía de fístula anal"
+     ]
+    },
+    {
+     "name": "Condilomas",
+     "url": "https://proctologiaonline.com/lp/g/condilomas/",
+     "path": [
+      "condilomas",
+      "consulta"
+     ],
+     "headlines": [
+      "Condilomas: Consulta Online",
+      "Especialista en Condilomas",
+      "Verrugas Anales: Consulta"
+     ],
+     "keywords": [
+      "condilomas anales",
+      "condilomas tratamiento",
+      "tratamiento de condilomas",
+      "verrugas anales",
+      "condilomas perianales"
+     ]
+    },
+    {
+     "name": "Segunda opinión",
+     "url": "https://proctologiaonline.com/lp/g/segunda-opinion/",
+     "path": [
+      "segunda",
+      "opinion"
+     ],
+     "headlines": [
+      "Segunda Opinión Proctológica",
+      "Antes de Operarte, Consulta",
+      "Cirugía en Lima: Orientación"
+     ],
+     "keywords": [
+      "segunda opinión proctólogo",
+      "segunda opinión cirugía hemorroides",
+      "segunda opinión fístula anal",
+      "operación de hemorroides precio",
+      "cirugía de hemorroides en lima"
+     ]
+    }
+   ],
+   "exclude_geo_ids": [
+    "9189140"
+   ]
+  },
+  {
+   "name": "PO | EN | Search | US-CA-Caribbean",
+   "language": "en",
+   "budget_usd_day": 10,
+   "bidding": {
+    "strategy": "MAXIMIZE_CLICKS",
+    "cpc_ceiling_usd": 2.0
+   },
+   "locations": [
+    "US",
+    "CA",
+    "JM",
+    "TT",
+    "BS",
+    "BB"
+   ],
+   "exclude": [],
+   "negatives": [
+    "free",
+    "home remedy",
+    "home remedies",
+    "cream",
+    "ointment",
+    "pictures",
+    "images",
+    "wikipedia",
+    "jobs",
+    "salary",
+    "course",
+    "dog",
+    "cat"
+   ],
+   "headlines_common": [
+    "Online Proctology Visit",
+    "Video Visit for USD 50",
+    "Licensed Physicians in Peru",
+    "Private and Confidential",
+    "Written Plan After Your Visit",
+    "Book on WhatsApp",
+    "30-Minute Video Consultation",
+    "Clínica Proctológica de Lima",
+    "Second Opinion from Peru",
+    "Pay with PayPal or Card",
+    "We Review Your Test Results",
+    "Treatment Options in Lima"
+   ],
+   "descriptions": [
+    "Private 30-minute video visit with a licensed colorectal specialist. Written plan after.",
+    "Get a second opinion on your diagnosis or surgery. Book your video visit on WhatsApp.",
+    "Licensed physicians in Peru. If you need an exam or surgery, we explain where and how.",
+    "USD 50 per visit. Pay with PayPal or card and get your secure video call link."
+   ],
+   "ad_groups": [
+    {
+     "name": "Colorectal specialist",
+     "url": "https://proctologiaonline.com/en/lp/g/colorectal-specialist/",
+     "path": [
+      "colorectal",
+      "online"
+     ],
+     "headlines": [
+      "Colorectal Specialist Online",
+      "See a Proctologist by Video",
+      "Talk to a Colorectal Doctor"
+     ],
+     "keywords": [
+      "colorectal specialist",
+      "proctologist",
+      "colorectal surgeon",
+      "colorectal doctor",
+      "proctologist online",
+      "rectal specialist"
+     ]
+    },
+    {
+     "name": "Hemorrhoids",
+     "url": "https://proctologiaonline.com/en/lp/g/hemorrhoids/",
+     "path": [
+      "hemorrhoids",
+      "consult"
+     ],
+     "headlines": [
+      "Hemorrhoid Video Consultation",
+      "Hemorrhoid Specialist Online",
+      "Hemorrhoid Treatment Options"
+     ],
+     "keywords": [
+      "hemorrhoid treatment",
+      "hemorrhoid doctor",
+      "hemorrhoid specialist",
+      "hemorrhoid removal",
+      "external hemorrhoids treatment",
+      "hemorrhoid surgery"
+     ]
+    },
+    {
+     "name": "Anal fissure",
+     "url": "https://proctologiaonline.com/en/lp/g/anal-fissure/",
+     "path": [
+      "anal-fissure",
+      "consult"
+     ],
+     "headlines": [
+      "Anal Fissure Consultation",
+      "Anal Fissure Specialist",
+      "Anal Fissure Treatment Plan"
+     ],
+     "keywords": [
+      "anal fissure treatment",
+      "anal fissure",
+      "chronic anal fissure",
+      "anal fissure doctor",
+      "anal fissure surgery"
+     ]
+    },
+    {
+     "name": "Anal fistula",
+     "url": "https://proctologiaonline.com/en/lp/g/anal-fistula/",
+     "path": [
+      "anal-fistula",
+      "consult"
+     ],
+     "headlines": [
+      "Anal Fistula Consultation",
+      "Anal Fistula Specialist",
+      "Anal Fistula Treatment Plan"
+     ],
+     "keywords": [
+      "anal fistula",
+      "anal fistula treatment",
+      "anal fistula surgery",
+      "perianal fistula",
+      "fistula specialist"
+     ]
+    },
+    {
+     "name": "Anal warts",
+     "url": "https://proctologiaonline.com/en/lp/g/anal-warts/",
+     "path": [
+      "anal-warts",
+      "consult"
+     ],
+     "headlines": [
+      "Anal Warts Consultation",
+      "Anal Warts Specialist",
+      "Anal Warts Treatment Plan"
+     ],
+     "keywords": [
+      "anal warts treatment",
+      "anal warts",
+      "anal warts doctor",
+      "condyloma treatment",
+      "perianal warts"
+     ]
+    },
+    {
+     "name": "Second opinion",
+     "url": "https://proctologiaonline.com/en/lp/g/second-opinion/",
+     "path": [
+      "second",
+      "opinion"
+     ],
+     "headlines": [
+      "Second Opinion Before Surgery",
+      "Colorectal Second Opinion",
+      "Surgery in Lima: Get Advice"
+     ],
+     "keywords": [
+      "second opinion colorectal surgery",
+      "second opinion hemorrhoid surgery",
+      "colorectal second opinion",
+      "hemorrhoid surgery abroad",
+      "medical tourism peru surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PO | FR | Recherche | Francophonie",
+   "language": "fr",
+   "budget_usd_day": 10,
+   "bidding": {
+    "strategy": "MAXIMIZE_CLICKS",
+    "cpc_ceiling_usd": 1.2
+   },
+   "locations": [
+    "FR",
+    "SN",
+    "CI",
+    "CM",
+    "MA",
+    "HT"
+   ],
+   "exclude": [],
+   "negatives": [
+    "gratuit",
+    "remède de grand-mère",
+    "remede de grand mere",
+    "pommade",
+    "crème",
+    "creme",
+    "photos",
+    "images",
+    "wikipedia",
+    "emploi",
+    "salaire",
+    "cours",
+    "chien",
+    "chat"
+   ],
+   "headlines_common": [
+    "Proctologue en Visio",
+    "Téléconsultation à 50 USD",
+    "Médecins Inscrits au Pérou",
+    "Consultation Privée",
+    "Compte Rendu Écrit",
+    "Rendez-vous sur WhatsApp",
+    "Visio de 30 Minutes",
+    "Clínica Proctológica de Lima",
+    "En Français, de Chez Vous",
+    "Payez par PayPal ou Carte",
+    "Nous Lisons vos Examens",
+    "Deuxième Avis Médical"
+   ],
+   "descriptions": [
+    "Visio privée de 30 min avec une proctologue inscrite au Pérou. Compte rendu écrit ensuite.",
+    "Vos symptômes et examens revus, puis un plan clair. Prenez rendez-vous sur WhatsApp.",
+    "Médecins au Pérou. Examen ou opération nécessaire ? Nous indiquons où et comment.",
+    "50 USD la consultation. Payez par PayPal ou carte et recevez le lien de votre appel vidéo."
+   ],
+   "ad_groups": [
+    {
+     "name": "Proctologue",
+     "url": "https://proctologiaonline.com/fr/lp/g/proctologue/",
+     "path": [
+      "proctologue",
+      "visio"
+     ],
+     "headlines": [
+      "Consultez un Proctologue",
+      "Proctologue en Ligne",
+      "Avis d'une Proctologue"
+     ],
+     "keywords": [
+      "proctologue",
+      "consultation proctologue",
+      "proctologue en ligne",
+      "rendez-vous proctologue",
+      "proctologie consultation"
+     ]
+    },
+    {
+     "name": "Hémorroïdes",
+     "url": "https://proctologiaonline.com/fr/lp/g/hemorroides/",
+     "path": [
+      "hemorroides",
+      "visio"
+     ],
+     "headlines": [
+      "Hémorroïdes : Téléconsultation",
+      "Hémorroïdes : Avis Spécialiste",
+      "Traitement des Hémorroïdes"
+     ],
+     "keywords": [
+      "hémorroïdes traitement",
+      "traitement hémorroïdes",
+      "hémorroïdes externes",
+      "hémorroïdes internes",
+      "médecin hémorroïdes",
+      "hemorroides traitement"
+     ]
+    },
+    {
+     "name": "Fissure anale",
+     "url": "https://proctologiaonline.com/fr/lp/g/fissure-anale/",
+     "path": [
+      "fissure-anale",
+      "visio"
+     ],
+     "headlines": [
+      "Fissure Anale : Consultation",
+      "Fissure Anale : Spécialiste",
+      "Traitement Fissure Anale"
+     ],
+     "keywords": [
+      "fissure anale",
+      "fissure anale traitement",
+      "traitement fissure anale",
+      "fissure anale chronique"
+     ]
+    },
+    {
+     "name": "Fistule anale",
+     "url": "https://proctologiaonline.com/fr/lp/g/fistule-anale/",
+     "path": [
+      "fistule-anale",
+      "visio"
+     ],
+     "headlines": [
+      "Fistule Anale : Consultation",
+      "Fistule Anale : Spécialiste",
+      "Traitement Fistule Anale"
+     ],
+     "keywords": [
+      "fistule anale",
+      "traitement fistule anale",
+      "fistule anale opération",
+      "fistule périanale"
+     ]
+    },
+    {
+     "name": "Condylomes",
+     "url": "https://proctologiaonline.com/fr/lp/g/condylomes/",
+     "path": [
+      "condylomes",
+      "visio"
+     ],
+     "headlines": [
+      "Condylomes : Consultation",
+      "Condylomes : Spécialiste",
+      "Verrues Anales : Avis Médical"
+     ],
+     "keywords": [
+      "condylomes anaux",
+      "condylome traitement",
+      "verrues anales",
+      "traitement condylomes"
+     ]
+    },
+    {
+     "name": "Deuxième avis",
+     "url": "https://proctologiaonline.com/fr/lp/g/deuxieme-avis/",
+     "path": [
+      "deuxieme",
+      "avis"
+     ],
+     "headlines": [
+      "Deuxième Avis Proctologique",
+      "Avant une Opération",
+      "Chirurgie à Lima : Conseils"
+     ],
+     "keywords": [
+      "deuxième avis proctologue",
+      "deuxième avis chirurgie hémorroïdes",
+      "second avis médical proctologie",
+      "opération hémorroïdes avis"
+     ]
+    }
+   ],
+   "location_geo_ids": [
+    "20123"
+   ],
+   "_quebec": "Quebec, Canada = geo 20123"
+  }
+ ],
+ "account": {
+  "customer_id": "469-958-6209",
+  "mcc": "166-104-9566 MCC Proctología",
+  "estado": "borrador: falta forma de pago"
+ }
+}
