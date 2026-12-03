@@ -77,9 +77,14 @@ export const attending: Record<'es' | 'en' | 'fr', string[]> = {
 
 export const filled = (v: string | undefined) => !!v && v.trim() !== '' && !/TODO/.test(v);
 
-// Mensaje precargado de WhatsApp: idioma + landing, SIN síntomas (BUILD §4).
-export const waHref = (msg: string) =>
-  filled(site.WHATSAPP_INTL) ? `https://wa.me/${site.WHATSAPP_INTL}?text=${encodeURIComponent(msg)}` : '#agendar';
+/** Código WEB de esta web para Kommo/Make (tabla del encargo, 3-dic-2026). No cambiar sin cambiar Make.
+ *  El texto es el mismo en ES, EN y FR: Make busca este texto exacto. */
+export const WA_CODIGO = 'WEB-PON';
+export const WA_TEXTO = `Hola, vengo de la web Proctología Online y quiero información (${WA_CODIGO})`;
+
+// Mensaje precargado de WhatsApp: único para toda la web (el mensaje propio se ignora), SIN síntomas.
+export const waHref = (_msg?: string) =>
+  filled(site.WHATSAPP_INTL) ? `https://wa.me/${site.WHATSAPP_INTL}?text=${encodeURIComponent(WA_TEXTO)}` : '#agendar';
 export const payHref = () => (filled(site.PAY_LINK_USD50) ? site.PAY_LINK_USD50 : '#agendar');
 
 // Nombre del médico según idioma (Dra. → Dr. en inglés, Dre en francés).

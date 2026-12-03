@@ -171,5 +171,39 @@ const year = 2026;
   <Icon name="whatsapp" size={22} /><span>{ui.whatsappCta}</span>
 </a>}
 {lang === 'fr' && <Cookie ui={ui} privacyHref={pageHref(lang, 'privacy')} />}
+<script is:inline>
+// AQUINT · atribución de formularios (encargo códigos WEB, 3-dic-2026).
+// Primer contacto con ventana de 90 días. Solo guarda UTM, identificadores de clic y la página de entrada
+// (origen + ruta, sin parámetros). Nunca guarda nada que escriba el paciente.
+// No toca formularios de búsqueda (GET) ni los que abren WhatsApp (action con wa.me / whatsapp, data-callback).
+(function () {
+  var CODIGO = "WEB-PON"; // el código de ESTA web, de la tabla
+  var KEYS = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","ttclid"];
+  var p = new URLSearchParams(location.search), stored = {};
+  try { stored = JSON.parse(localStorage.getItem("aq_attr") || "{}"); } catch (e) {}
+  var fresh = KEYS.some(function (k) { return p.get(k); });
+  if (fresh || !stored.t || Date.now() - stored.t > 90 * 864e5) {
+    stored = { t: Date.now(), landing_url: location.origin + location.pathname };
+    KEYS.forEach(function (k) { if (p.get(k)) stored[k] = p.get(k); });
+    try { localStorage.setItem("aq_attr", JSON.stringify(stored)); } catch (e) {}
+  }
+  function campo(f, k, v) {
+    var i = f.querySelector('input[name="' + k + '"]');
+    if (!i) { i = document.createElement("input"); i.type = "hidden"; i.name = k; f.appendChild(i); }
+    if (!i.value || i.type === "hidden") i.value = v;
+  }
+  function aplicar() {
+    document.querySelectorAll("form").forEach(function (f) {
+      var m = (f.getAttribute("method") || "").toLowerCase();
+      var a = f.getAttribute("action") || "";
+      if (/wa\.me|whatsapp/i.test(a) || f.hasAttribute("data-callback") || f.getAttribute("role") === "search") return;
+      if (m === "get" && !/web3forms/i.test(a)) return;
+      KEYS.concat(["landing_url"]).forEach(function (k) { if (stored[k]) campo(f, k, stored[k]); });
+      campo(f, "web_codigo", CODIGO);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", aplicar); else aplicar();
+})();
+</script>
 </body>
 </html>
