@@ -20,13 +20,15 @@ import Logo from '../components/Logo.astro';
   </div>
 </main>
 <script is:inline>
-// AQUINT · atribución de formularios (encargo códigos WEB, 3-dic-2026).
+// AQUINT · atribución de formularios (encargo códigos WEB, 3-dic-2026; v2 4-dic-2026: marca Google Ads).
 // Primer contacto con ventana de 90 días. Solo guarda UTM, identificadores de clic y la página de entrada
 // (origen + ruta, sin parámetros). Nunca guarda nada que escriba el paciente.
 // No toca formularios de búsqueda (GET) ni los que abren WhatsApp (action con wa.me / whatsapp, data-callback).
+// v2: si la visita llegó desde un anuncio de Google (gclid, gbraid, wbraid o utm_source=google con medio de pago),
+// el código del WhatsApp pasa de (WEB-XXX) a (WEB-XXX-G). El número y el resto del texto no cambian.
 (function () {
   var CODIGO = "WEB-PON"; // el código de ESTA web, de la tabla
-  var KEYS = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","fbclid","ttclid"];
+  var KEYS = ["utm_source","utm_medium","utm_campaign","utm_term","utm_content","gclid","gbraid","wbraid","fbclid","ttclid"];
   var p = new URLSearchParams(location.search), stored = {};
   try { stored = JSON.parse(localStorage.getItem("aq_attr") || "{}"); } catch (e) {}
   var fresh = KEYS.some(function (k) { return p.get(k); });
@@ -35,6 +37,12 @@ import Logo from '../components/Logo.astro';
     KEYS.forEach(function (k) { if (p.get(k)) stored[k] = p.get(k); });
     try { localStorage.setItem("aq_attr", JSON.stringify(stored)); } catch (e) {}
   }
+  var GOOGLE = !!(stored.gclid || stored.gbraid || stored.wbraid ||
+    (/^(google|adwords)$/i.test(stored.utm_source || "") && /^(cpc|ppc|paid|sem|paidsearch|pmax|display)$/i.test(stored.utm_medium || "")));
+  var RE = new RegExp(CODIGO + "(\\)|%29)", "gi");
+  function marca(u) { return GOOGLE && typeof u === "string" ? u.replace(RE, CODIGO + "-G$1") : u; }
+  function esWa(u) { return /wa\.me|whatsapp/i.test(u || ""); }
+  window.aqWaG = marca;
   function campo(f, k, v) {
     var i = f.querySelector('input[name="' + k + '"]');
     if (!i) { i = document.createElement("input"); i.type = "hidden"; i.name = k; f.appendChild(i); }
@@ -49,6 +57,33 @@ import Logo from '../components/Logo.astro';
       KEYS.concat(["landing_url"]).forEach(function (k) { if (stored[k]) campo(f, k, stored[k]); });
       campo(f, "web_codigo", CODIGO);
     });
+    if (GOOGLE) {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        var h = a.getAttribute("href"); if (esWa(h)) a.setAttribute("href", marca(h));
+      });
+      document.querySelectorAll("[data-wa-texto]").forEach(function (el) {
+        el.setAttribute("data-wa-texto", marca(el.getAttribute("data-wa-texto")));
+      });
+    }
+  }
+  if (GOOGLE) {
+    var abrir = window.open;
+    window.open = function (u) {
+      var args = [].slice.call(arguments); if (esWa(String(u))) args[0] = marca(String(u));
+      return abrir.apply(window, args);
+    };
+    ["click", "auxclick"].forEach(function (ev) {
+      window.addEventListener(ev, function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (a && esWa(a.getAttribute("href"))) a.setAttribute("href", marca(a.getAttribute("href")));
+      }, true);
+    });
+    window.addEventListener("submit", function (e) {
+      var f = e.target;
+      if (!f || !f.getAttribute || !esWa(f.getAttribute("action"))) return;
+      var t = f.querySelector('[name="text"]');
+      if (t) t.value = marca(t.value);
+    }, true);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", aplicar); else aplicar();
 })();
